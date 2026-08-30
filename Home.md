@@ -1,4 +1,4 @@
-# Lose Your Head - The Client Case
+# Instructies leertaak Lose Your Head - The Client Case
 
 Ontwerp en ontwikkel met een team een website voor een opdrachtgever, op basis van een headless CMS en een framework.
 
