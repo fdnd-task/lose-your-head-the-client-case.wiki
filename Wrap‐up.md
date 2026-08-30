@@ -24,6 +24,8 @@ We gaan samen aan de slag met het updaten van de oplever [todo lijst](https://gi
 
 Wat moet er in de oplevering zitten?
 
+Gaan we samen maken
+<!--
 - [`README.md`](#readme)
 - [Alles moet getest zijn](#testen)
 - [Projectboard](#projectboard)
@@ -73,7 +75,7 @@ Wat moet er in de oplevering zitten?
 - User test
 - Responsive + Device test + Browser test
 - Html validator
-
+-->
 
 ### 2. Voorbereiding sprint review
 
