@@ -4,6 +4,13 @@
 
 Over het opzetten van het raamwerk voor jouw website en het onderzoeken van principes en best-practices van het SvelteKit framework.
 
+<!--
+Verplaatsen van reactivity en runes van sprint 13
+- Je hebt een keer iets gehoord over runes in Svelte
+- Je hebt de reactivity hack in werking gezien en kunt die copy-pasten als dat nodig is
+- Je hebt een voorbeeld gezien van werken met gebruikersdata dmv. forms en actions
+
+-->
 ### Aanpak
 
 Bij het opstarten van een website in een nieuw framework is het belangrijk zo snel mogelijk een raamwerk voor verdere ontwikkeling neer te zetten. Veel bedrijven hebben hier een standaard *boilerplate* voor (denk even terug aan de we<3web sessie met Martijn Nieuwenhuizen).
