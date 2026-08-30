@@ -13,13 +13,16 @@ In deze workshop ga je met je team een kleurenpalet samenstellen om te gebruiken
 Een kleurenpalet bestaat uit verschillende kleuren die gebruikt kunnen worden in een ontwerp. Als je de kleuren voor een ontwerp goed vastlegt in de styleguide kan je met je team goede afspraken maken en zorg je ervoor dat het ontwerp consistent kan worden toegepast.
 
 In styleguides zie je soms dat een kleurenpalet bestaat uit een paar kleuren. Maar een goed webdesign kan je niet met 5 kleuren maken. Er zijn veel meer kleuren nodig voor een goed ontwerp. 
-<img src="styleguide-you-need-more-colors-than-you-think.jpg"><br>
+
+![styleguide-you-need-more-colors-than-you-think](https://github.com/user-attachments/assets/c3b60537-1208-4195-831f-70a7d22dc28f)
+*Voorbeeld van een sitemap met paginanummers*
+
 _Een goed ontwerp heeft veel meer kleuren nodig - [Refactoring UI](https://www.refactoringui.com) van Adam Wathan & Steve Schoger_
 
 ### Kleurenpalet samenstellen
 Een tip voor een goed bruikbaar kleurenpalet is: bepaal meerdere donkere en lichte varianten per kleur. Zo kan je in een ontwerp meer kleuren gebruiken dan alleen de volle kleuren.
 
-<img src="styleguide-color-palet-with-shades.jpg"><br>
+<img width="861" height="455" alt="styleguide-color-palet-with-shades" src="https://github.com/user-attachments/assets/18d4a7fa-d1e9-4be3-bbbb-0002c4a11953" /><br>
 
 Een kleurenpalet bestaat meestal uit een primaire kleur, secundaire kleur (of contrast kleur), accent kleuren en een neutrale kleur voor achtergronden, lijnen, teksten of iconen. Per kleur heb je 5–10 lichtere en donkere varianten nodig waar je uit kan kiezen.
 
@@ -35,7 +38,7 @@ Bepaal de primaire kleur, secundaire kleur, accent kleuren en neutrale kleur in 
 
 💡 Je kan donkere en lichte variatie maken door de _lightness_ in `HSL()` te veranderen, maar het kan mooier zijn om de _hue_ aan te passen, zodat je een warme, rijke kleurvariatie krijgt.
 
-<img src="styleguide-lightness-of-hue-variaties.jpg"><br>
+<img width="702" height="165" alt="styleguide-lightness-of-hue-variaties" src="https://github.com/user-attachments/assets/2b26885b-cd88-4446-8c39-7eb836427ebd" /><br>
 _Soms is het mooier om niet de lightness te veranderen maar de hue aan te passen - [Refactoring UI](https://www.refactoringui.com) van Adam Wathan & Steve Schoge_
 
 #### 🛠️ Opdracht: light/darkmode
@@ -43,12 +46,12 @@ Ontwerp allemaal een dark-mode versie (of light-mode als je al een donkere versi
 
 💡 Let op dat wit op zwart een te hoog contrast kan hebben. Vooral als een gebruiker het scherm heel fel heeft staan. Probeer eens donker grijs op de achtergrond. En hoe ziet dit eruit met hele licht grijze teksten?
 
-<img src="styleguide-avoid-pure-black.jpg"><br>
+<img width="1108" height="711" alt="styleguide-avoid-pure-black" src="https://github.com/user-attachments/assets/e5cef9f7-9599-49f8-8c17-1957356914b5" /><br>
 _Zwart heeft 0% brightness en wit 100%, dit contrast kan onprettig zijn om naar te kijken, heel donker grijs zorgt voor een nette contrast - [Practical UI](https://www.practical-ui.com) van Adham Dannaway_
 
 💡 Let op dat de leesbaarheid van teksten in dark mode kan veranderen. Witte tekst op een donkere achtergrond heeft meer line-height nodig dan donkere tekst op een witte achtergrond. Probeer dit maar eens uit in jullie Figma ontwerp. 
 
-<img src="styleguide-color-and-leading.jpg"><br>
+<img width="1636" height="1022" alt="styleguide-color-and-leading" src="https://github.com/user-attachments/assets/aef67373-ef7b-41e1-94c4-0d0a4ba8a588" /><br>
 _Dit voorbeeld laat zien dat een lichte tekst op een donkere achtergrond een grotere regelafstand nodig heeft._
 
 <!-- 
@@ -81,7 +84,7 @@ Sinds [CSS Color Module Level 4](https://www.w3.org/TR/css-color-4/) is de synta
 
 Een meer intuitieve manier van kleur definieren is met `hsl()`, in plaats van rgb waardes wordt een kleur gedefinieerd door de _hue_, _saturation_ en _lightness_.  
 
-<img src="styleguide-hsl-color-wheel.jpg"><br>
+<img width="915" height="903" alt="styleguide-hsl-color-wheel" src="https://github.com/user-attachments/assets/ab761a8f-12a7-4730-806c-8d2b77d3e295" /><br>
 _[HSL color wheel Codepen](https://codepen.io/websanity/pres/QWNMRq) van WebSanity_
 
 `hsl()` geeft niet alleen een meer gevoelsmatige manier van kleuren definieren. Het zorgt er ook voor dat je met behulp van custom properties eenvoudig verschillende states van een button kan coderen. 
@@ -118,12 +121,12 @@ button {
 ### New CSS Color Functions
 Sinds een paar jaar zijn er meerdere kleuren functies bijgekomen. Zoals `lab()` en `lch()`. Hiermee kan je ook meer kleuren laten zien dan met `rgb()` en `hsl()`.
 
-<img src="styleguide-hsl-lchl.avif"><br>
+<img width="1600" height="617" alt="styleguide-hsl-lchl" src="https://github.com/user-attachments/assets/a7e1ea88-7646-46ca-993f-240470298735" /><br>
 _lch-kleuren worden anders opgebouwd dan bijvorbeeld hsl-kleuren, dat geeft soms mooiere en frissere kleuren_
 
 Omdat schermen steeds beter worden en meer kleuren kunnen laten zien zijn er nieuwe 'color spaces' bedacht zoals `Display-P3`. Als een gebruiker een modern scherm heeft dan kan je veel mooiere, heldere kleuren tonen. 
 
-<img src="styleguide-display-p3.jpg"><br>
+<img width="682" height="409" alt="styleguide-display-p3" src="https://github.com/user-attachments/assets/3f7c2fa1-a173-4203-aa0b-25c14eb62f5f" /><br>
 _het kleurenspectrum van Display-P3 is een stuk groter dan van rgb_
 
 👉 Kan jouw scherm deze kleuren laten zien? Hoe zit het met browser ondersteuning? Hoe zou je dit kunnen gebruiken voor jullie opdracht?
@@ -170,7 +173,7 @@ Zo is het bijvoorbeeld niet meer nodig om kommas te gebruiken in `rgb()` en `hsl
 
 In WCAG 3 komt een nieuwe manier om te meten of teksten goed leesbaar zijn op een achtergondkleur: APCA (Advanced Perceptual Contrast Algorithm). Deze methode kijkt verder dan licht-donker contrast en houdt rekening met hoe mensen contrast daadwerkelijk ervaren.
 
-<img src="styleguide-apca.png"><br>
+<img width="1200" height="600" alt="styleguide-apca" src="https://github.com/user-attachments/assets/edf02f2d-448c-4c2a-9ebf-b96226349c6d" /><br>
 _Hier kan je de verschillen zien tussen WCAG2 en ACPA contrast test_
 
 💡 Vind je dit interessant en wil je er meer over lezen? Lees hier wat je hiermee kan doen: 
