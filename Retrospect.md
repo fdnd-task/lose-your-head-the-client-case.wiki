@@ -43,6 +43,7 @@ Elk team krijgt een link om uit te pluizen en te posten op het random kanaal. Je
 - Probeer de code uit, als dat mogelijk is, maak een voorbeeld op codepen (of Gist als het meer theoretisch is)
 - Post een samenvatting + voorbeeld in codepen **vandaag** op het random kanaal, tag je teamleden in de post. 
 
+<!--
 |Team|Link|
 |------|-----|
 |Oncollaboration|https://css-tricks.com/what-can-we-actually-do-with-corner-shape/|
@@ -58,7 +59,7 @@ Elk team krijgt een link om uit te pluizen en te posten op het random kanaal. Je
 |Embassy of the free mind|https://utilitybend.com/blog/styling-siblings-with-CSS-has-never-been-easier.-Experimenting-with-sibling-count-and-sibling-index/|
 |Buurtcampuskrant|https://www.oddbird.net/2025/09/23/type-units/|
 |SnappThis|https://frontendmasters.com/blog/the-coyier-css-starter/|
-
+-->
 _💡 ProTip: Lees al deze artikelen en maak samenvattingen op je Gist, learning journal of i love web._
 
 ### Extra bronnen
