@@ -2,34 +2,27 @@
 
 ## Project inrichting
 
-Over projectmethodiek, standup en de Scrum methode.
+Over SCRUM: Team, Sprint planning en Stand-up
 
 ### Aanpak
 <!-- We schrijven in principe geen tutorials maar helpen ze op weg. -->
 
-Bij elk project rijst dezelfde vraag: **hoe organiseer je het werk zodat iedereen weet wat er moet gebeuren, wanneer het klaar moet zijn, en hoe je samen waarde oplevert?**  
+Vorige sprint hebben jullie onderzocht welke projectmethodieken er allemaal zijn. Vandaag gaan we ons verder verdiepen in de SCRUM methode en wat dat omvat. Niet alles tegelijk natuurlijk, maar in stapjes. 
 
-Daar zijn door de jaren heen verschillende projectmethodieken voor ontwikkeld: van klassieke methodes tot moderne methodes.
-
-Vandaag onderzoeken jullie eerst de verschillende methodieken die er bestaan, daarna zoomen we in op Scrum, omdat we die binnen FDND gebruiken.  
-
-1. Projectmethodieken
+1. Scrum team
 2. Sprint planning
 3. Stand-up
 
+### 1. Scrum team
 
-### 1. Projectmethodieken
+In een Scrum team bestaan er verschillende rollen. Deze rollen helpen om het team zo efficient mogelijk te laten werken. 
 
-In de wereld van webdevelopment is **Scrum** één van de meest gebruikte methodieken. Het is populair omdat het teams helpt wendbaar te blijven, snel waarde te leveren aan opdrachtgevers, en continu te verbeteren. Maar welke zijn er eigenlijk nog meer. 
-
-**🛠️ Opdracht 1 (30 min)**  
+**🛠️ Opdracht 1 (10 min)**  
 
 Doe deze oefening op het whiteboard.
 
-1. Welke verschillende projectmethodieken zijn er voor webprojecten?
-2. Wat is de meest gebruikte? Welke het mist?
-3. Wat denk je dat de 'beste' methodiek is en waarom?
-
+1. Zoek op wat de verschillende rollen zijn in Scrum
+2. Verdeel de rollen binnen het team
 
 ### 2. Sprint planning
 
@@ -43,21 +36,11 @@ Doe deze oefening op het whiteboard.
 2. Welke doen jullie al met je team en welke missen?
 3. Zoek uit welke andere onderdelen van Scrum je al doet. 
 
-**🛠️ Opdracht 3 (10 min)**  
-
-Binnen SCRUM zijn er ook verschillende rollen in het team. 
-
-Doe deze oefening op het whiteboard.
-
-1. Zoek op wat de verschillende rollen zijn in Scrum
-2. Verdeel de rollen binnen het team
-
-
 ### 3. Stand-up
 
 Een belangrijk onderdeel van samenwerken is elkaar op de hoogte houden. Scrum heeft hier een manier voor bedacht.
 
-**🛠️ Opdracht 4 (5 min)**  
+**🛠️ Opdracht 3 (5 min)**  
 
 1. Zoek op hoe een standup werkt. Schrijf de stappen op het whiteboard.
 2. Doe een standup met je team, waar een docent bij is. 
@@ -65,8 +48,6 @@ Een belangrijk onderdeel van samenwerken is elkaar op de hoogte houden. Scrum he
 
 #### Extra bronnen
 <!-- Extra links voor documentatie en tutorials -->
-
-[Projectmethodieken @ Asana](https://asana.com/nl/resources/project-management-methodologies)
 
 
 ### 💪 Extra uitdagingen
