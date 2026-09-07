@@ -59,5 +59,4 @@ Een belangrijk onderdeel van samenwerken is elkaar op de hoogte houden. Scrum he
 Zet de antwoorden in je learning journal:
 1. Wat zijn de onderdelen van de Scrum methodiek?
 2. Hoe helpt Scrum jou in projectmanagement?
-3. Welke andere methodiek zou je willen uitproberen?
 4. Wat is een sprint 0?
