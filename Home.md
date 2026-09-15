@@ -17,10 +17,10 @@ Deze sprint begin met de opdracht voor een opdrachtgever. Je kiest een project e
 Deze leertaak wordt behandeld in Sprint 14. er worden verschillende workshops aangeboden
 
 - [Sprint Planning](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Sprint-planning)
+- [Projectinrichting](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Projectinrichting)
 - [Informatiearchitectuur ](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Informatie-architectuur)
 - [Code/Design-review - week 1](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Code-&-Design-review-week-1)
 - [Styleguide en kleur](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Styleguide-en-kleur)
-- [Projectinrichting](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Projectinrichting)
 - [Code/Design-review - week 2](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Code-&-Design-review-week-2)
 - [Core SvelteKit principes](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Core-SvelteKit-principes)
 - [Wrap up](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Wrap%E2%80%90up)
