@@ -25,7 +25,7 @@ Deze leertaak wordt behandeld in Sprint 14. er worden verschillende workshops aa
 - [Core SvelteKit principes](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Core-SvelteKit-principes)
 - [Code/Design-review - week 2](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Code-&-Design-review-week-2)
 
-- Workshop the new responsive
+- [Workshop the new responsive](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/The-new-responsive)
 - [Wrap up](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Wrap%E2%80%90up)
 - [Retrospect](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Retrospect)
 
