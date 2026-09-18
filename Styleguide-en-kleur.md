@@ -15,7 +15,6 @@ Een kleurenpalet bestaat uit verschillende kleuren die gebruikt kunnen worden in
 In styleguides zie je soms dat een kleurenpalet bestaat uit een paar kleuren. Maar een goed webdesign kan je niet met 5 kleuren maken. Er zijn veel meer kleuren nodig voor een goed ontwerp. 
 
 ![styleguide-you-need-more-colors-than-you-think](https://github.com/user-attachments/assets/c3b60537-1208-4195-831f-70a7d22dc28f)
-*Voorbeeld van een sitemap met paginanummers*
 
 _Een goed ontwerp heeft veel meer kleuren nodig - [Refactoring UI](https://www.refactoringui.com) van Adam Wathan & Steve Schoger_
 
