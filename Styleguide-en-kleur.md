@@ -168,7 +168,7 @@ Zo is het bijvoorbeeld niet meer nodig om kommas te gebruiken in `rgb()` en `hsl
 👉 Bedenk voor jullie styleguide een CSS strategie waarmee je de nieuwe kleurenschema's en ontwikkelingen kan toepassen, terwijl de moeder van Koop nog steeds jullie website goed kan bekijken.
 
 
-### WCAG 3
+<!-- ### WCAG 3
 
 In WCAG 3 komt een nieuwe manier om te meten of teksten goed leesbaar zijn op een achtergondkleur: APCA (Advanced Perceptual Contrast Algorithm). Deze methode kijkt verder dan licht-donker contrast en houdt rekening met hoe mensen contrast daadwerkelijk ervaren.
 
@@ -178,7 +178,7 @@ _Hier kan je de verschillen zien tussen WCAG2 en ACPA contrast test_
 💡 Vind je dit interessant en wil je er meer over lezen? Lees hier wat je hiermee kan doen: 
 https://rox.nl/blog/apca-vervangt-wcag2-contrast
 
-<!-- https://typefully.com/DanHollick/wcag-3-and-apca-sle13GMW2Brp -->
+https://typefully.com/DanHollick/wcag-3-and-apca-sle13GMW2Brp -->
 
 
 
