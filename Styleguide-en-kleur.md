@@ -28,7 +28,7 @@ Een kleurenpalet bestaat meestal uit een primaire kleur, secundaire kleur (of co
 #### 🛠️ Opdracht: Kleuren bepalen
 Alle teamleden maken in Figma dezelfde pagina met verschillende kleuren en/of kleurvariaties. Zorg dat je minimaal 3 verschillende versies hebt.
 
-Bespreek de verschillende versies en stel 1 ontwerp samen op basis van jullie beste ideeen en uitwerkingen. (Bewaar je variaties)
+Bespreek de verschillende versies en stel 1 ontwerp samen op basis van jullie beste ideeën en uitwerkingen. (Bewaar je variaties)
 
 #### 🛠️ Opdracht: Kleurvariaties bepalen
 Maak een overzicht van alle kleuren die jullie in het ontwerp hebben gebruikt.  
