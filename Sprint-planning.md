@@ -31,12 +31,11 @@ Semester 3 bereid je voor op de beroepspraktijk. Om die reden werken we serieuze
 #### Analyseren
 
 1. Lees de hele leertaak goed door voor je verder gaat
-2. Bekijk de repo op [FDND-Agency](https://github.com/fdnd-agency) waarin jullie gaan werken en zet zo nodig issues aan (laat de wiki en discussions uit). Koppel het automatisch opnemen van nieuwe issues in het projectboard, lees zo nodig nog eens het artikel ‘Adding items automatically’ van de GitHub documentatie (zie bronnen).
-3. Bekijk alle informatie in de repository, wellicht kan je al context van het project krijgen door de bestanden die hier staan.
-4. Bekijk het projectboard en eventuele bestaande issues. Verplaats eventuele bestaande issues naar de backlog en zorg dat je in ieder geval de kolommen: Backlog, Todo, In Progress, Review en Done in het board hebt opgenomen.
-5. Check of alle teamleden invited zijn, spreek Joost of Justus via teams aan als dit (nog) niet het geval is.
+3. Bekijk alle informatie in de repository van je project, wellicht kan je al context van het project krijgen door de bestanden die hier staan.
+4. Bekijk het projectboard en eventuele bestaande issues. 
+5. Check of alle teamleden invited zijn, spreek Dorien of Joost via teams aan als dit (nog) niet het geval is.
 6. Maak een issue aan in jouw repo met de titel 'Briefing/debriefing'. Hier ga je de voorbereiding, documentatie en debriefing aan toevoegen en hier noteer je zo nodig de feedback van de opdrachtgever. Voeg het issue toe aan jouw project board met de roadmap en geef het een *tijdspad*. Bereid met jouw team de briefing voor, spiek zo nodig nog even bij [de instructies van de workshop briefing/debriefing uit Sprint 2](https://github.com/fdnd-task/briefing-debriefing/blob/main/docs/INSTRUCTIONS.md).
-7. Schrijf een goede debriefing, zorg dat alle teamleden de debrief gelezen (en gecontroleerd) hebben voor je deze opstuurt. Zorg dat je spellingscheck hebt uitgevoerd!
+7. Schrijf een goede debriefing, zorg dat alle teamleden de debrief gelezen (en gecontroleerd) hebben voor je deze opstuurt. Zorg dat je een spellingscheck hebt uitgevoerd!
 8. Doe aan de hand van het gesprek een *content inventory*, lees zo nodig nog eens het artikel ‘Content Inventory and Auditing 101’ van de Nielsen Norman Group. (zie bronnen).
 6. Maak keuzes en leg deze vast door issues in te schieten. *NB: Niet een issue met alle keuzes maar losse issues per item!*
 7. Werk verder aan de hand van issues door telkens een issue op te pakken en alles wat ermee te maken heeft bij deze issue vast te leggen.
