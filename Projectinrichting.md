@@ -22,7 +22,7 @@ In een Scrum team bestaan er verschillende rollen. Deze rollen helpen om het tea
 Doe deze oefening op het whiteboard.
 
 1. Zoek op wat de verschillende rollen zijn in Scrum
-2. Verdeel de rollen binnen het team
+2. Verdeel de rollen binnen het team (je kunt dit als je wilt ook wisselen per sprint)
 
 ### 2. Sprint planning
 
@@ -34,7 +34,6 @@ Doe deze oefening op het whiteboard.
 
 1. Wat zijn de stappen in de Scrum sprint planning?
 2. Welke doen jullie al met je team en welke missen?
-3. Zoek uit welke andere onderdelen van Scrum je al doet. 
 
 ### 3. Stand-up
 
