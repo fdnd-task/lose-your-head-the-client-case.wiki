@@ -2,15 +2,16 @@
 
 ## Core sveltekit principes
 
+<!--
 Over het opzetten van het raamwerk voor jouw website en het onderzoeken van principes en best-practices van het SvelteKit framework.
 
-<!--
+
 Verplaatsen van reactivity en runes van sprint 13
 - Je hebt een keer iets gehoord over runes in Svelte
 - Je hebt de reactivity hack in werking gezien en kunt die copy-pasten als dat nodig is
 - Je hebt een voorbeeld gezien van werken met gebruikersdata dmv. forms en actions
 
--->
+
 ### Aanpak
 
 Bij het opstarten van een website in een nieuw framework is het belangrijk zo snel mogelijk een raamwerk voor verdere ontwikkeling neer te zetten. Veel bedrijven hebben hier een standaard *boilerplate* voor (denk even terug aan de we<3web sessie met Martijn Nieuwenhuizen).
@@ -52,7 +53,6 @@ Zie je het verschil? In het tweede voorbeeld is een rol opgenomen (senior fronte
 4. Wissel van tafel, je mag niet bij je eigen team aanschuiven. Presenteer jouw Gist en leer van je klasgenoten!
 
 #### Extra bronnen (ProTips!)
-<!-- Extra links voor documentatie en tutorials -->
 - Lees meer over [pair programming](http://www.extremeprogramming.org/rules/pair.html) op een site met de [eXtreme Programming regels](http://www.extremeprogramming.org/rules.html). Waarschijnlijk herken je veel elementen uit de manier waarop we bij FDND samenwerken.
 - [How to Use LLMs as a Coding Assistant (The Prompt Engineer's Way)](https://freedium.cfd/https://medium.com/design-bootcamp/how-to-use-llms-as-a-coding-assistant-the-prompt-engineers-way-f3fa8ea3aa2c)
 - Leer meer over het maken van goede prompts via [Prompt Engineering Guide](https://www.promptingguide.ai/)
@@ -64,3 +64,4 @@ Zet de antwoorden in je learning journal.
 1. Welke stappen neem je om een project in SvelteKit op te starten?
 2. Hoe kan je AI gebruiken om principes en best-practices van een framework te ontdekken?
 3. Welke SvelteKit principes en best-practices heb je geleerd te gebruiken?
+-->
