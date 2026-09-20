@@ -39,6 +39,6 @@ Focus sprint 14 - De focus van deze sprint ligt op het grip krijgen van de infor
 - [ ] Het ontwerp is gerealiseerd met HTML/CSS/JS in Sveltekit. Opgeleverde code voldoet aan de FDND code conventies.
 - [ ] Het project staat op Github en heeft een live url, deployment (CI/CD) is geregeld via Netlify.
 - [ ] Het project is uitvoerig getest, testresultaten zijn vastgelegd en worden opgevolgd met acties.
-- [ ] Al voorgaande punten zijn navolgbaar in helder opgesplitste en afgebakende issues, opgenomen in een publiek projectboard in de repository op GitHub.
+- [ ] Al voorgaande punten zijn navolgbaar in helder opgesplitste en afgebakende issues (Epics, User stories, taken), opgenomen in een publiek projectboard in de repository op GitHub.
 - [ ] Er is gereflecteerd op de manier van samenwerken en inzichten zijn opgenomen in LEARNINGS.md
 
