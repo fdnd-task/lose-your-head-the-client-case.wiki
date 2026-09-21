@@ -17,8 +17,8 @@ Jullie gaan met een nieuw team samenwerken. Om heldere afspraken te kunnen maken
 
 #### Teamafspraken (als team)
 
-- [ ] Lees de [instructies voor de leertaak](INSTRUCTIONS.md) en de sprint planning (dit bestand) allemaal zorgvuldig door
-- [ ] Vul met elkaar de uitgebreide versie van het [teamcanvas](https://theteamcanvas.com/) in en zorg dat iedereen op de hoogte is van elkaars *personal goals* (leervragen)
+- [ ] Lees de instructies voor de leertaak en de sprint planning (dit bestand) allemaal zorgvuldig door
+- [ ] Vul met elkaar de uitgebreide versie van het [teamcanvas](https://github.com/fdnd-task/your-tribe-squad-page/wiki/team-canvas) in en zorg dat iedereen op de hoogte is van elkaars *personal goals* (leervragen)
 - [ ] Maak afspraken over samenwerking, je houdt je in ieder geval aan de [FDND Code Conventies](https://docs.fdnd.nl/conventies.html).
 - [ ] Leg bovenstaande zaken vast in CONTRIBUTING.md
 
@@ -34,7 +34,7 @@ Semester 3 bereid je voor op de beroepspraktijk. Om die reden werken we serieuze
 3. Bekijk alle informatie in de repository van je project, wellicht kan je al context van het project krijgen door de bestanden die hier staan.
 4. Bekijk het projectboard en eventuele bestaande issues. 
 5. Check of alle teamleden invited zijn, spreek Dorien of Joost via teams aan als dit (nog) niet het geval is.
-6. Maak een issue aan in jouw repo met de titel 'Briefing/debriefing'. Hier ga je de voorbereiding, documentatie en debriefing aan toevoegen en hier noteer je zo nodig de feedback van de opdrachtgever. Voeg het issue toe aan jouw project board met de roadmap en geef het een *tijdspad*. Bereid met jouw team de briefing voor, spiek zo nodig nog even bij [de instructies van de workshop briefing/debriefing uit Sprint 2](https://github.com/fdnd-task/briefing-debriefing/blob/main/docs/INSTRUCTIONS.md).
+6. Maak een issue aan in jouw repo met de titel 'Briefing/debriefing'. Hier ga je de voorbereiding, documentatie en debriefing aan toevoegen en hier noteer je zo nodig de feedback van de opdrachtgever. Voeg het issue toe aan jouw project board met de roadmap en geef het een *tijdspad*. Bereid met jouw team de briefing voor, spiek zo nodig nog even bij [de instructies van de workshop briefing/debriefing uit Sprint 2](https://github.com/fdnd-task/the-client-website/wiki/briefing-debriefing).
 7. Schrijf een goede debriefing, zorg dat alle teamleden de debrief gelezen (en gecontroleerd) hebben voor je deze opstuurt. Zorg dat je een spellingscheck hebt uitgevoerd!
 8. Doe aan de hand van het gesprek een *content inventory*, lees zo nodig nog eens het artikel ‘Content Inventory and Auditing 101’ van de Nielsen Norman Group. (zie bronnen).
 6. Maak keuzes en leg deze vast door issues in te schieten. *NB: Niet een issue met alle keuzes maar losse issues per item!*
@@ -83,8 +83,8 @@ Voor de gebruiker is testen de belangrijkste fase uit de DLC. Dit is waar je era
   - devicetest (oude en nieuwe mobieltjes, tablets, laptops)
 
 ### Bronnen
-- [Workshop briefing/debriefing](https://github.com/fdnd-task/the-client-website/blob/main/docs/briefing-debriefing.md)
-- [Workshop Styleguide](https://github.com/fdnd-task/look-and-feel-corporate-identity/blob/main/docs/styleguide.md)
+<!-- - [Workshop briefing/debriefing](https://github.com/fdnd-task/the-client-website/blob/main/docs/briefing-debriefing.md) -->
+<!-- - [Workshop Styleguide](https://github.com/fdnd-task/look-and-feel-corporate-identity/blob/main/docs/styleguide.md) -->
 - [Content Inventory and Auditing 101 @ Nielsen Norman Group](https://www.nngroup.com/articles/content-audits/)
 - [Adding items automatically @ GitHub Docs > Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects/automating-your-project/adding-items-automatically)
 - [Interactive Tutorial @ Svelte.dev](https://svelte.dev/tutorial/kit/introducing-sveltekit)
