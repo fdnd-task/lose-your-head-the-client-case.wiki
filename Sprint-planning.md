@@ -33,7 +33,7 @@ Semester 3 bereid je voor op de beroepspraktijk. Om die reden werken we serieuze
 1. Lees de hele leertaak goed door voor je verder gaat
 3. Bekijk alle informatie in de repository van je project, wellicht kan je al context van het project krijgen door de bestanden die hier staan.
 4. Bekijk het projectboard en eventuele bestaande issues. 
-5. Check of alle teamleden invited zijn, spreek Dorien of Joost via teams aan als dit (nog) niet het geval is.
+5. Check of alle teamleden invited zijn.
 6. Maak een issue aan in jouw repo met de titel 'Briefing/debriefing'. Hier ga je de voorbereiding, documentatie en debriefing aan toevoegen en hier noteer je zo nodig de feedback van de opdrachtgever. Voeg het issue toe aan jouw project board met de roadmap en geef het een *tijdspad*. Bereid met jouw team de briefing voor, spiek zo nodig nog even bij [de instructies van de workshop briefing/debriefing uit Sprint 2](https://github.com/fdnd-task/the-client-website/wiki/briefing-debriefing).
 7. Schrijf een goede debriefing, zorg dat alle teamleden de debrief gelezen (en gecontroleerd) hebben voor je deze opstuurt. Zorg dat je een spellingscheck hebt uitgevoerd!
 8. Doe aan de hand van het gesprek een *content inventory*, lees zo nodig nog eens het artikel ‘Content Inventory and Auditing 101’ van de Nielsen Norman Group. (zie bronnen).
