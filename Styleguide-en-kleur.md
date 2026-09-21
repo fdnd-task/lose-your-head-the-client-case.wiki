@@ -29,16 +29,16 @@ Een kleurenpalet bestaat meestal uit een primaire kleur, secundaire kleur (of co
 Maak een overzicht van alle kleuren die jullie in het ontwerp hebben gebruikt. Bepaal de `Hue` van deze kleur.
 
 #### 🛠️ Opdracht: Kleurvariaties bepalen 
-Breid je kleurenpalet uit met verschillende donkere en lichte varianten in HSL. Ieder teamlid maakt 3 donkere varianten per kleur, en 3 lichte varianten per kleur. Zo krijg je een kleurenpalet met 7 variaties per kleur.
-
-Bespreek de verschillende versies en stel 1 kleurenpalet samen. (Bewaar je variaties)
+Breid je kleurenpalet uit met verschillende donkere en lichte varianten in `HSL`. Ieder teamlid maakt 3 donkere varianten per kleur, en 3 lichte varianten per kleur. Zo krijg je een kleurenpalet met 7 variaties per kleur.
 
 💡 Je kan donkere en lichte variatie maken door de _lightness_ in `HSL()` te veranderen, maar het kan mooier zijn om de _hue_ aan te passen, zodat je een warme, rijke kleurvariatie krijgt.
 
 <img width="702" height="165" alt="styleguide-lightness-of-hue-variaties" src="https://github.com/user-attachments/assets/2b26885b-cd88-4446-8c39-7eb836427ebd" /><br>
 _Soms is het mooier om niet de lightness te veranderen maar de hue aan te passen - [Refactoring UI](https://www.refactoringui.com) van Adam Wathan & Steve Schoge_
 
-Bepaal de primaire kleur, secundaire kleur, accent kleuren en neutrale kleur in `HSL()` waarden in Figma. Zou je hier gebruik kunnen maken van custom properties voor de `--h`, `--s` en de `--l`?
+Bespreek de verschillende versies en stel 1 kleurenpalet samen. (Bewaar je variaties)
+
+Bepaal de primaire kleur, secundaire kleur, accent kleuren en neutrale kleur in `HSL()` waarden in Figma en denk na over de naamgeving voor `custom properties`. Zou je `custom properties` kunnen gebruiken voor de `--h`, `--s` en de `--l`?
 
 #### 🛠️ Opdracht: light/darkmode
 Ontwerp allemaal een dark-mode versie (of light-mode als je al een donkere versie hebt). Alle teamleden maken in Figma dezelfde pagina met dark-mode kleuren. Zorg dat je minimaal 3 verschillende versies hebt, bespreek de verschillende versies en stel 1 ontwerp samen op basis van jullie beste ideeën en uitwerkingen. (Bewaar je variaties)
