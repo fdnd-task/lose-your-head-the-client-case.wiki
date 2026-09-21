@@ -45,7 +45,7 @@ _Zwart heeft 0% brightness en wit 100%, dit contrast kan onprettig zijn om naar 
 
 💡 Let op dat de leesbaarheid van teksten in dark mode kan veranderen. Witte tekst op een donkere achtergrond heeft meer line-height nodig dan donkere tekst op een witte achtergrond. Probeer dit maar eens uit in jullie Figma ontwerp. 
 
-<img width="1636" height="1022" alt="styleguide-color-and-leading" src="https://github.com/user-attachments/assets/aef67373-ef7b-41e1-94c4-0d0a4ba8a588" /><br>
+<img width="1636" alt="styleguide-color-and-leading" src="https://github.com/user-attachments/assets/aef67373-ef7b-41e1-94c4-0d0a4ba8a588" /><br>
 _Dit voorbeeld laat zien dat een lichte tekst op een donkere achtergrond een grotere regelafstand nodig heeft._
 
 <!-- 
