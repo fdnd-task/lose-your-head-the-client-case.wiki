@@ -40,7 +40,7 @@ Ontwerp allemaal een dark-mode versie (of light-mode als je al een donkere versi
 
 💡 Let op dat wit op zwart een te hoog contrast kan hebben. Vooral als een gebruiker het scherm heel fel heeft staan. Probeer eens donker grijs op de achtergrond. En hoe ziet dit eruit met hele licht grijze teksten?
 
-<img width="1108" height="711" alt="styleguide-avoid-pure-black" src="https://github.com/user-attachments/assets/e5cef9f7-9599-49f8-8c17-1957356914b5" /><br>
+<img width="1108" alt="styleguide-avoid-pure-black" src="https://github.com/user-attachments/assets/e5cef9f7-9599-49f8-8c17-1957356914b5" /><br>
 _Zwart heeft 0% brightness en wit 100%, dit contrast kan onprettig zijn om naar te kijken, heel donker grijs zorgt voor een net contrast - [Practical UI](https://www.practical-ui.com) van Adham Dannaway_
 
 💡 Let op dat de leesbaarheid van teksten in dark mode kan veranderen. Witte tekst op een donkere achtergrond heeft meer line-height nodig dan donkere tekst op een witte achtergrond. Probeer dit maar eens uit in jullie Figma ontwerp. 
