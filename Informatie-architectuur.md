@@ -29,9 +29,8 @@ Informatie Architectuur gaat over:
 **🛠️ Opdracht 1 (30 min)**  
 
 Zoek met je team online naar een definitie van Informatie Architectuur. Schrijf in eigen woorden op het whiteboard:
-1. Wat is informatie architectuur volgens jullie?
-2. Welke vormen van informatie architectuur zijn er, noteer ze en maak er een tekening bij
-3. Zoek voorbeelden van sites die deze structuren gebruiken
+1. Zoek online naar wat informatie architectuur is, schrijf de definitie op het bord
+2. Zoek online naar voorbeelden van hoe je informatie architectuur kunt weergeven, schrijf deze op het bord.
 
 ### 2. Sitemap
 
