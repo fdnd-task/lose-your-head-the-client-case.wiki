@@ -44,8 +44,8 @@ Schets een sitemap van de verschillende pagina's van de opdracht die je deze wee
 Doe deze oefening op het whiteboard. 
 
 1. Schrijf bovenaan de sitemap de ontwerpvraag van de opdrachtgever.
-2. Onderzoek welke pagina's de website moet krijgen. Gebruik de briefing die je hebt gehad, de documentatie en/of het design dat je hebt gekregen.
-3. Teken de homepage bovenaan en geef deze pagina nummer 0. Teken daarna alle pagina's die onder de homepage vallen, geef ze een titel en een nummer. Teken daarna de pagina's die een niveau dieper horen en geef ze de nummers 1.1, 1.2, ... of 2.1, 2.2, ... als ze onder pagina 2.0 vallen. Teken een niveau dieper als er nog meer pagina's zijn, pas de nummering aan, trek lijnen, etc ...
+2. Onderzoek welke pagina's de website moet krijgen, of al heeft. Gebruik de briefing die je hebt gehad, de documentatie en/of het design dat je hebt gekregen.
+3. Teken de homepage bovenaan en geef deze pagina nummer 0. Teken daarnaast alle andere pagina's/routes, geef ze een titel en een nummer. Teken daarna de pagina's die een niveau dieper horen en geef ze de nummers 1.1, 1.2, ... of 2.1, 2.2, ... als ze onder pagina 2.0 vallen. Teken een niveau dieper als er nog meer pagina's zijn, pas de nummering aan, trek lijnen, etc ...
 
 ### 3. User journey
 
@@ -76,7 +76,7 @@ Teken nette wireframes van de verschillende pagina van de website die je gaat on
 3. Noteer het organisatie schema en kenmerk van de dynamische informatie (b.v. organisatieschema: alfabetisch, kenmerk: titel)
 
 ### 4. Datamodel
-Een datamodel laat de logische structuur van een database zien, inclusief de relaties tussen tabellen. Het is belangrijk om dit goed te doorgronden om structuur aan te brengen in je website. Als je nog geen API hebt is dit het begin punt om je Directus database in te stellen. Heb je wel al een API dan helpt een datamodel om grip te krijgen op de data die je kunt gebruiken. 
+Een datamodel laat de logische structuur van een database zien, inclusief de relaties tussen database tabellen. Het is belangrijk om dit goed te doorgronden om structuur aan te brengen in je website. Als je nog geen API hebt is dit het begin punt om je Directus database in te stellen. Heb je wel al een API dan helpt een datamodel om grip te krijgen op de data die je kunt gebruiken. 
 
 
 ![Datamodel van een Blog](https://github.com/user-attachments/assets/635af31e-4afb-4e59-9c32-ba1a3584debf)
