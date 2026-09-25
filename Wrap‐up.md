@@ -141,7 +141,7 @@ Portflow bewijslast:
 4. S14: Styleguide
 5. S14: Standup
 6. S14: Code & Design Review W2
-7. S14: SvelteKit Principe Gist
+7. S14: SvelteKit Principes
 8. S14: Sprint review (na sprint review)
 9. S14: ...
 
