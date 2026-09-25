@@ -38,6 +38,7 @@ Doe deze oefening op het whiteboard.
 1. Maak een timeline op het bord van een sprint met de Scrum onderdelen die we de afgelopen sprints hebben behandeld (ook vandaag).
 
 <img width="600" height="167" alt="Sprint verloop" src="https://github.com/user-attachments/assets/69cea790-2106-4135-8a72-717c02b5ecaa" />
+
 _Welke onderdelen van Scrum waar in de de sprint_
 
 
