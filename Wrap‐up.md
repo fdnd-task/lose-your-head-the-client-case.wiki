@@ -16,7 +16,7 @@ Vorige sprint hebben we samen een [todo lijst](https://github.com/fdnd-task/your
 
 ### 1. Oplevering
 
-We gaan samen aan de slag met het updaten van de oplever [todo lijst](https://github.com/fdnd-task/your-tribe-for-life-squad-page/blob/main/docs/wrapup.md#oplever-todos), deze kun je dan verwerken in de `CONTRIBUTING.md`. Deze keer meer gefocused op de sprint oplevering.
+We gaan samen aan de slag met het updaten van de oplever [todo lijst](https://github.com/fdnd-task/your-tribe-for-life-squad-page/wiki/Wrap%E2%80%90up), deze kun je dan verwerken in de `CONTRIBUTING.md`. Deze keer meer gefocused op de sprint oplevering.
 
 **🛠️ Opdracht 1 (15 min)**  
 
@@ -25,6 +25,7 @@ We gaan samen aan de slag met het updaten van de oplever [todo lijst](https://gi
 Wat moet er in de oplevering zitten?
 
 Gaan we samen maken
+
 <!--
 - [`README.md`](#readme)
 - [Alles moet getest zijn](#testen)
