@@ -105,29 +105,28 @@ De presentaties worden bij de grote schermen gehouden, 1 team presenteert, de an
 #### Indeling:
 
 Groep 1
-- **Docent**: Jad
-- Herstelkompas
-- Designing for Recognition
-- Bajeslab
+* **Docent**: Joost
+* Africanair
+* Buurtcampuskrant
+* Footguard
+* Herstelkompas
 
 Groep 2
-- **Docent**: Joost
-- Buurtcampuskrant
-- AdConnect
-- Oncollaboration
+
+* **Docent**: Krijn
+* HvanA.nl Barometer
+* Nebula Xplorer 
+* Preludefonds Instrumentenuitleen
+* Prologg
+
 
 Groep 3
-- **Docent**: Dorien
-- SnappThis
-- Embassy of the Free Mind
-- Milledoni
+* **Docent**: Dorien
+* Q42 Museumplatform
+* Quickscan dashboard
+* SnappThis
+* Toolgankelijk
 
-Groep 4
-- **Docent**: Justus
-- Civic Social Media Toolbox
-- FootGuard
-- Nebula - Xplorer
-- BijlmerChronicles
 
 
 ### 3. Voorbereiding retrospect
