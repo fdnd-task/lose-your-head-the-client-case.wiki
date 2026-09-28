@@ -4,7 +4,7 @@
 
 ### Progressive Enhancement en Reactivity
 
-Over hoe in SvelteKit websites server-side first kunnen worden opgebouwd, en hoe je die vervolgens enhanced met reactivity via runes.
+Over hoe in SvelteKit websites server-side first worden opgebouwd, en hoe je die vervolgens enhanced met reactivity via runes.
 
 Progressive enhancement helpt de eindgebruiker: die krijgt een website die altijd werkt, ook op een trage verbinding, een oud device, als JavaScript faalt of niet wordt ondersteund.
 
