@@ -35,8 +35,8 @@ Bekijk in teams de volgende vijf FDND projecten.
 - https://herstelkompas.dev.fdnd.nl/ - [repo](https://github.com/fdnd-agency/herstelkompas)
 - https://toolgankelijk.dev.fdnd.nl/ - [repo](https://github.com/fdnd-agency/toolgankelijk) (vraag een login aan team Toolgankelijk)
 
-1. Open elke website twee keer: één keer normaal, één keer met JavaScript uitgeschakeld in de browser (devtools → Settings → Debugger → "Disable JavaScript", of een extensie zoals "Disable JavaScript").
-2. Loop per project de belangrijkste interactieve features na (navigatie, filters, formulieren, zoeken, favorieten/like-knoppen, paginering, modals, etc.) en noteer in een tabel: welke features werken wél, welke werken niet zonder JS.
+1. Open elke website twee keer: één keer normaal, één keer met JavaScript uitgeschakeld in de browser.
+2. Loop per project de belangrijkste interactieve features na (navigatie, filters, formulieren, zoeken, favorieten/like-knoppen, paginering, modals, etc.) en noteer in een tabel: welke features werken wél en welke niet werken zonder JS.
 3. Duik voor de features die het níet doen in de bijbehorende repository (). Zoek op:
    - Wordt de state alleen met `$state`-achtige runes bijgehouden, zonder server-fallback?
    - Gebeurt de actie met een `on:click` handler die alleen client-side iets doet, in plaats van een `<form>` met een `action`/`load` functie?
