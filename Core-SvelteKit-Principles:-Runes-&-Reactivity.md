@@ -1,10 +1,99 @@
 # Lose Your Head - The Client Case
 
-## Core sveltekit principes
+## Core SvelteKit Principles: Runes & Reactivity
 
-<!--
+# SvelteKit Core Principles - Reactivity & Runes
+
+## Progressive Enhancement en Reactivity
+
+Over hoe in SvelteKit websites server-side first worden opgebouwd, en hoe je die vervolgens "enhanced" met reactivity via runes.
+
+Progressive enhancement helpt de eindgebruiker: die krijgt een website die altijd werkt, ook op een trage verbinding, een oud device, als JavaScript faalt of niet wordt ondersteund.
+
+Progressive enhancement helpt bij na te denken over wat server-side first hoort te gebeuren (forms, data, navigatie) en wat vervolgens als enhancement kan worden toegevoegd aan de client.
+
+### Aanpak
+
+Jullie onderzoeken deze sprint hoe bestaande FDND projecten werken met en zonder JavaScript, en passen dat vervolgens toe op jullie eigen project. Dat doen we in een aantal stappen:
+
+1. Wat is progressive enhancement en waarom is het belangrijk in SvelteKit?
+2. Onderzoek: welke features werken wel/niet zonder JavaScript?
+3. Server-side first bouwen (`export const csr = false`)
+4. Enhancen met reactivity en runes
+
+### 1. Wat is progressive enhancement?
+
+SvelteKit is zo ontworpen dat pagina's en formulieren by default ook zonder JavaScript werken: navigatie via echte `<a>` links, formulieren via echte `<form>` POST- of GET-requests. JavaScript voegt daarna snelheid en interactiviteit toe (client-side routing, optimistic UI, reactivity), maar is niet verplicht om de core functionality te laten werken.
+
+Reactivity in Svelte 5 wordt geregeld met **runes** (bijvoorbeeld; `$props`, `$state`, `$derived`, `$effect`). Dit is puur client-side gedrag: het bepaalt hoe de UI reageert ná het laden van JS, niet of een feature werkt zonder JS.
+
+**🛠️ Opdracht 1 (45 min)**
+
+Bekijk in teams de volgende vijf FDND projecten. De repositories van deze projecten zijn bekend/beschikbaar.
+
+- https://africanair.org/
+- https://buurtcampuskrant.dev.fdnd.nl/
+- https://footguard.dev.fdnd.nl/
+- https://herstelkompas.dev.fdnd.nl/
+- https://toolgankelijk.dev.fdnd.nl/
+
+1. Open elke website twee keer: één keer normaal, één keer met JavaScript uitgeschakeld in de browser (devtools → Settings → Debugger → "Disable JavaScript", of een extensie zoals "Disable JavaScript").
+2. Loop per project de belangrijkste interactieve features na (navigatie, filters, formulieren, zoeken, favorieten/like-knoppen, paginering, modals, etc.) en noteer in een tabel: welke features werken wél, welke werken niet zonder JS.
+3. Duik voor de features die het níet doen in de bijbehorende repository. Zoek op:
+   - Wordt de state alleen met `$state`-achtige runes bijgehouden, zonder server-fallback?
+   - Gebeurt de actie met een `on:click` handler die alleen client-side iets doet, in plaats van een `<form>` met een `action`/`load` functie?
+   - Wordt er client-side gefetcht (bijv. in een `$effect` of `onMount`) in plaats van data server-side te laden via `load()`?
+   - Wordt er een JavaScript library gebruikt (bijvoorbeeld een interactieve kaart) zonder alternatieve tekst (gestructureerd in HTML)
+4. Documenteer, in een issue bij het betreffende project, per feature die niet werkt zonder client side javascript: **wat** er niet werkt, **waarom** (technische oorzaak), en **hoe** dit opgelost zou kunnen worden volgens progressive enhancement (bijv. een `<form method="POST">` met een `use:enhance` in plaats van een losse click-handler, of data ophalen in `+page.server.js` in plaats van client-side).
+
+### 2. Server-side first bouwen
+
+Voordat je een component enhanced en reactief maakt, zorg je ervoor dat het eerst server-side goed werkt. In SvelteKit forceer je dit door client-side rendering (en dus hydratation) voor een route uit te zetten:
+
+```js
+// +page.server.js
+export const csr = false;
+```
+
+Zolang deze regel erin staat, moet de pagina volledig werken op basis van server-rendering en normale form submits. Dit dwingt je om de logica in `load()`, form `actions`, en server-side redirects te zetten in plaats van in client-side state.
+
+**🛠️ Opdracht 2 (60 min)**
+1. Kies uit je eigen project één interactief component, bestand of nieuw (bijv. een filter, een like-knop, een zoekveld, een formulier, een comment-sectie).
+2. Zet in de bijbehorende route `export const csr = false` in `+page.server.js`.
+3. Bouw of herbouw het component zó dat het volledig server-side werkt:
+   - Schrijf semantische HTML
+   - Schrijf baseline CSS
+   - Gebruik een `<form>` met een `action` in `+page.server.js` voor elke POST interactie.
+   - Gebruik een `<form>` met een `goto()` en `URLSearchParams` voor elke GET interactie.
+   - Laad de benodigde data via `load()` in `+page.server.js` of `+page.js`.
+   - Test dit door de pagina te herladen zonder dat er iets stuk gaat: elke actie moet een normale page (re)load triggeren en het juiste resultaat tonen.
+4. Enhance het component eerst met CSS
+5. Werkt het component naar behoren server-side? Verwijder dan `export const csr = false` en enhance het component stap voor stap:
+   - Voeg `use:enhance` toe aan je `<form method="POST">` voor progressive enhancement (voorkomt full page reload, blijft werken als JS faalt).
+   - Voeg waar nodig reactivity toe met runes (`$state`, `$derived`) voor directe feedback (bijv. optimistic UI, een teller, een toggle-state) zonder dat de server-functionaliteit verloren gaat.
+   - Gebruik `$effect` alleen waar het echt nodig is (bijv. focus zetten, een externe library initialiseren) — niet als vervanging voor `load()` of form actions.
+6. Noteer in je learning journal: wat deed je component vóór de enhancement (server-only), en wat voegt de JS-laag concreet toe?
+
+#### Extra bronnen
+
+- [Deeltaak Progressive Enhancement](https://github.com/fdnd-task/progressive-enhancement/blob/main/docs/INSTRUCTIONS.md)
+- [web.dev: Learn Progressive Enhancement](https://web.dev/learn/design/progressive-enhancement/)
+- [SvelteKit: Progressive enhancement](https://svelte.dev/docs/kit/form-actions#Progressive-enhancement)
+- [SvelteKit: Page options - csr](https://svelte.dev/docs/kit/page-options#csr)
+- [Svelte 5: $state rune](https://svelte.dev/docs/svelte/$state)
+- [Svelte 5: $derived rune](https://svelte.dev/docs/svelte/$derived)
+- [Svelte 5: $effect rune](https://svelte.dev/docs/svelte/$effect)
+
+### ✒️ Leervragen
+
+Zet de antwoorden in je learning journal:
+1. Wat is progressive enhancement in je eigen woorden, en waarom past dit bij SvelteKit?
+2. Welke van de vijf onderzochte FDND projecten had de meeste problemen zonder JavaScript, en wat was daarvan de technische oorzaak?
+3. Wat is het verschil tussen state die je met runes bijhoudt en state/data die via `load()` en form `actions` loopt?
+4. Hoe hielp het bouwen met `csr = false` je om betere keuzes te maken in je eigen component?
+
+<--
 Over het opzetten van het raamwerk voor jouw website en het onderzoeken van principes en best-practices van het SvelteKit framework.
-
 
 Verplaatsen van reactivity en runes van sprint 13
 - Je hebt een keer iets gehoord over runes in Svelte
