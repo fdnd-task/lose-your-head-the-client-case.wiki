@@ -91,6 +91,7 @@ Zet de antwoorden in je learning journal:
 4. Hoe hielp het bouwen met `csr = false` je om betere keuzes te maken in je eigen component?
 
 <--
+
 Over het opzetten van het raamwerk voor jouw website en het onderzoeken van principes en best-practices van het SvelteKit framework.
 
 Verplaatsen van reactivity en runes van sprint 13
