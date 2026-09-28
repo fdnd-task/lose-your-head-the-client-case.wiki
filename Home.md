@@ -19,12 +19,12 @@ Deze leertaak wordt behandeld in Sprint 14. er worden verschillende workshops aa
 - [Sprint Planning](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Sprint-planning)
 - [Projectinrichting](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Projectinrichting)
 - [Informatiearchitectuur ](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Informatie-architectuur)
-- [Code/Design-review - week 1](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Code-&-Design-review-week-1)
+- [Code & Design-review - week 1](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Code-&-Design-review-week-1)
 - [Styleguide en kleur](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Styleguide-en-kleur)
 - [Core SvelteKit principes](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Core-SvelteKit-principes)
-- [Code/Design-review - week 2](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Code-&-Design-review-week-2)
-- [Workshop the new responsive](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/The-new-responsive)
-- [Wrap up](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Wrap%E2%80%90up)
+- [Code & Design-review - week 2](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Code-&-Design-review-week-2)
+- [Typografie in Web design](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Typografie-in-Web-design)
+- [Wrap up](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Wrap-up)
 - [Retrospect](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Retrospect)
 
 ## Definitions of Done
