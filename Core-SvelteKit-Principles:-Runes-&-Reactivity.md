@@ -27,17 +27,17 @@ Reactivity in Svelte 5 wordt geregeld met **runes** (bijvoorbeeld; `$props`, `$s
 
 **🛠️ Opdracht 1 (45 min)**
 
-Bekijk in teams de volgende vijf FDND projecten. De repositories van deze projecten zijn bekend/beschikbaar.
+Bekijk in teams de volgende vijf FDND projecten.
 
-- https://africanair.org/
-- https://buurtcampuskrant.dev.fdnd.nl/
-- https://footguard.dev.fdnd.nl/
-- https://herstelkompas.dev.fdnd.nl/
-- https://toolgankelijk.dev.fdnd.nl/
+- https://africanair.org/ - [repo](https://github.com/fdnd-agency/africanair.org)
+- https://buurtcampuskrant.dev.fdnd.nl/ - [repo](https://github.com/fdnd-agency/buurtcampuskrant)
+- https://footguard.dev.fdnd.nl/ - [repo](https://github.com/fdnd-agency/footguard) (vraag een login aan team Footguard)
+- https://herstelkompas.dev.fdnd.nl/ - [repo](https://github.com/fdnd-agency/herstelkompas)
+- https://toolgankelijk.dev.fdnd.nl/ - [repo](https://github.com/fdnd-agency/toolgankelijk)
 
 1. Open elke website twee keer: één keer normaal, één keer met JavaScript uitgeschakeld in de browser (devtools → Settings → Debugger → "Disable JavaScript", of een extensie zoals "Disable JavaScript").
 2. Loop per project de belangrijkste interactieve features na (navigatie, filters, formulieren, zoeken, favorieten/like-knoppen, paginering, modals, etc.) en noteer in een tabel: welke features werken wél, welke werken niet zonder JS.
-3. Duik voor de features die het níet doen in de bijbehorende repository. Zoek op:
+3. Duik voor de features die het níet doen in de bijbehorende repository (). Zoek op:
    - Wordt de state alleen met `$state`-achtige runes bijgehouden, zonder server-fallback?
    - Gebeurt de actie met een `on:click` handler die alleen client-side iets doet, in plaats van een `<form>` met een `action`/`load` functie?
    - Wordt er client-side gefetcht (bijv. in een `$effect` of `onMount`) in plaats van data server-side te laden via `load()`?
