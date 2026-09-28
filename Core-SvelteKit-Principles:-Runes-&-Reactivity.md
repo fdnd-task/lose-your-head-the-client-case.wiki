@@ -8,7 +8,7 @@ Over hoe in SvelteKit websites server-side first worden opgebouwd, en hoe je die
 
 Progressive enhancement helpt de eindgebruiker: die krijgt een website die altijd werkt, ook op een trage verbinding, een oud device, als JavaScript faalt of niet wordt ondersteund.
 
-Progressive enhancement helpt bij na te denken over wat server-side first hoort te gebeuren (forms, data, navigatie) en wat vervolgens als enhancement kan worden toegevoegd aan de client.
+Progressive enhancement helpt bij na te denken over wat server-side first hoort te gebeuren (forms, data, navigatie, url, etc) en wat vervolgens als enhancement kan worden toegevoegd aan de client.
 
 #### Aanpak
 
