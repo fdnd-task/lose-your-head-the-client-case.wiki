@@ -4,7 +4,7 @@
 
 ### Progressive Enhancement en Reactivity
 
-Over hoe in SvelteKit websites server-side first worden opgebouwd, en hoe je die vervolgens "enhanced" met reactivity via runes.
+Over hoe in SvelteKit websites server-side first worden opgebouwd, en hoe je die vervolgens enhanced met reactivity via runes.
 
 Progressive enhancement helpt de eindgebruiker: die krijgt een website die altijd werkt, ook op een trage verbinding, een oud device, als JavaScript faalt of niet wordt ondersteund.
 
@@ -12,7 +12,7 @@ Progressive enhancement helpt bij na te denken over wat server-side first hoort 
 
 #### Aanpak
 
-Jullie onderzoeken deze sprint hoe bestaande FDND projecten werken met en zonder JavaScript, en passen dat vervolgens toe op jullie eigen project. Dat doen we in een aantal stappen:
+Jullie onderzoeken deze sprint hoe bestaande FDND projecten werken met én zonder JavaScript, en passen dat vervolgens toe op jullie eigen project. Dat doen we in een aantal stappen:
 
 1. Wat is progressive enhancement en waarom is het belangrijk in SvelteKit?
 2. Onderzoek: welke features werken wel/niet zonder JavaScript?
