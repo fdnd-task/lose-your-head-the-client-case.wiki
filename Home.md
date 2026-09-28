@@ -16,16 +16,16 @@ Deze sprint begin met de opdracht voor een opdrachtgever. Je kiest een project e
 
 Deze leertaak wordt behandeld in Sprint 14. er worden verschillende workshops aangeboden
 
-- [Sprint Planning](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Sprint-planning)
-- [Projectinrichting](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Projectinrichting)
-- [Informatiearchitectuur ](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Informatie-architectuur)
-- [Code & Design-review - week 1](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Code-&-Design-review-week-1)
-- [Styleguide en kleur](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Styleguide-en-kleur)
-- [Core SvelteKit principes](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Core-SvelteKit-principes)
-- [Code & Design-review - week 2](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Code-&-Design-review-week-2)
-- [Typografie in Web design](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Typografie-in-Web-design)
-- [Wrap up](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Wrap-up)
-- [Retrospect](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Retrospect)
+- [Sprint Planning](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/sprint-planning)
+- [Projectinrichting](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/projectinrichting)
+- [Informatiearchitectuur ](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/informatie-architectuur)
+- [Code & Design-review - week 1](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/code-&-design-review-week-1)
+- [Styleguide en kleur](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/styleguide-en-kleur)
+- [Core SvelteKit principes](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/core-svelteKit-principes)
+- [Code & Design-review - week 2](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/code-&-design-review-week-2)
+- [Typografie in Web design](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/typografie-in-Web-design)
+- [Wrap up](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/wrap-up)
+- [Retrospect](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/retrospect)
 
 ## Definitions of Done
 
