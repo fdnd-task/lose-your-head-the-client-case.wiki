@@ -1,6 +1,6 @@
 # Lose Your Head - The Client Case
 
-## Wrapup
+## Wrap-up
 <!-- Leuke intro -->
 
  Hoe ver ben je gekomen? Laatste dingen afmaken, elkaar helpen, documentatie op orde brengen, sprint review voorbereiden.
