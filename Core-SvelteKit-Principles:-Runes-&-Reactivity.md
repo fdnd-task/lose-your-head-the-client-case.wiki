@@ -90,7 +90,7 @@ Zet de antwoorden in je learning journal:
 3. Wat is het verschil tussen state die je met runes bijhoudt en state/data die via `load()` en form `actions` loopt?
 4. Hoe hielp het bouwen met `csr = false` je om betere keuzes te maken in je eigen component?
 
-<--
+<!--
 
 Over het opzetten van het raamwerk voor jouw website en het onderzoeken van principes en best-practices van het SvelteKit framework.
 
