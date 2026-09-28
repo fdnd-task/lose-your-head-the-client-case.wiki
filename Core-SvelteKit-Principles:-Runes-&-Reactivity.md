@@ -33,7 +33,7 @@ Bekijk in teams de volgende vijf FDND projecten.
 - https://buurtcampuskrant.dev.fdnd.nl/ - [repo](https://github.com/fdnd-agency/buurtcampuskrant)
 - https://footguard.dev.fdnd.nl/ - [repo](https://github.com/fdnd-agency/footguard) (vraag een login aan team Footguard)
 - https://herstelkompas.dev.fdnd.nl/ - [repo](https://github.com/fdnd-agency/herstelkompas)
-- https://toolgankelijk.dev.fdnd.nl/ - [repo](https://github.com/fdnd-agency/toolgankelijk)
+- https://toolgankelijk.dev.fdnd.nl/ - [repo](https://github.com/fdnd-agency/toolgankelijk) (vraag een login aan team Toolgankelijk)
 
 1. Open elke website twee keer: één keer normaal, één keer met JavaScript uitgeschakeld in de browser (devtools → Settings → Debugger → "Disable JavaScript", of een extensie zoals "Disable JavaScript").
 2. Loop per project de belangrijkste interactieve features na (navigatie, filters, formulieren, zoeken, favorieten/like-knoppen, paginering, modals, etc.) en noteer in een tabel: welke features werken wél, welke werken niet zonder JS.
