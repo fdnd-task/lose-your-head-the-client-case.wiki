@@ -52,7 +52,7 @@ export const csr = false;
 Zolang deze regel erin staat, moet de pagina volledig werken op basis van server-rendering en normale form submits. Dit dwingt je om de logica in `load()`, form `actions`, en server-side redirects te zetten in plaats van in client-side state.
 
 **🛠️ Opdracht 2 (75 min)**
-1. Kies uit je eigen project één interactief component, bestand of nieuw (bijv. een filter, een like-knop, een zoekveld, een formulier, een comment-sectie).
+1. Kies uit je eigen project één interactief component, bestaand of nieuw (bijv. een filter, een like-knop, een zoekveld, een formulier, een comment-sectie).
 2. Zet in de bijbehorende route `export const csr = false` in `+page.server.js`.
 3. Bouw of herbouw het component zó dat het volledig server-side werkt:
    - Schrijf semantische HTML
