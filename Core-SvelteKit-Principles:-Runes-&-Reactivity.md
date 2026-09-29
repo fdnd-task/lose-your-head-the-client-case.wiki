@@ -1,6 +1,4 @@
-# Lose Your Head - The Client Case
-
-## Core SvelteKit Principles: Runes & Reactivity
+## Lose Your Head - The Client Case
 
 Over hoe in SvelteKit websites server-side first worden opgebouwd, en hoe je die vervolgens enhanced met reactivity via runes.
 
@@ -44,7 +42,7 @@ Bekijk in teams de volgende drie FDND projecten:
 
 1. Open elke website twee keer: één keer normaal, één keer met JavaScript uitgeschakeld in de browser.
 2. Loop per project de belangrijkste interactieve features na (navigatie, filters, formulieren, zoeken, favorieten/like-knoppen, paginering, modals, etc.) en noteer in een tabel: welke features werken wél en welke niet werken zonder JS.
-3. Zoek, voor de features die het níet doen, met hulp van de [AI Chat van de HvA](http://aichat.hva.nl/) per feature uit **waarom** (door welke code) het niet werkt, en **hoe** dit opgelost zou kunnen worden volgens het principe van progressive enhancement.
+3. Zoek, voor de features die het níet doen, met hulp van de [AI Chat van de HvA](https://aichat.hva.nl/) per feature uit **waarom** (door welke code) het niet werkt, en **hoe** dit opgelost zou kunnen worden volgens het principe van progressive enhancement.
 4. Schrijf op het whiteboard per feature de **wat**, **waarom** en **hoe** én de bijbehorende prompts op.
 
 ### 2. Server-side first bouwen en vervolgens enhancen met reactivity en runes
