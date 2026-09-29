@@ -19,7 +19,7 @@ Jullie onderzoeken hoe bestaande FDND projecten werken met én zonder JavaScript
 
 #### 1. Onderzoek met AI server-side first & Progressive Ehancement in SvelteKit
 
-SvelteKit is zo ontworpen dat pagina's en formulieren by default ook zonder JavaScript werken: navigatie via echte <a> links, formulieren via echte <form> POST- of GET-requests. JavaScript voegt daarna snelheid en interactiviteit toe (client-side routing, optimistic UI, reactivity), maar is niet verplicht om de core functionality te laten werken.
+SvelteKit is zo ontworpen dat pagina's en formulieren by default ook zonder JavaScript werken: navigatie via echte <a> links, formulieren via echte `<form>` POST- of GET-requests. JavaScript voegt daarna snelheid en interactiviteit toe (client-side routing, optimistic UI, reactivity), maar is niet verplicht om de core functionality te laten werken.
 
 Reactivity in Svelte 5 wordt geregeld met runes (bijvoorbeeld; $props, $state, $derived, $effect). Dit is puur client-side gedrag: het bepaalt hoe de UI reageert ná het laden van JS, niet of een feature werkt zonder JS.
 
