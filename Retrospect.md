@@ -11,15 +11,19 @@ Terugkijken op de afgelopen 3 weken, wat heb je allemaal geleerd en wat kun je d
 Jullie hebben de sprint review achter de rug, dus nu is het tijd om te reflecteren op de samenwerking de afgelopen drie weken. Vandaag gaan jullie aan de slag met de volgende onderdelen:
 
 1. Mappen van bewijslast
-2. Retrospective
-3. Refinement
+2. Refinement
+3. Retrospect
 4. Living standards
 
 ## 1. Mappen van bewijslast
 
 We gaan samen de bewijslast in portflow mappen op de indicatoren. 
 
-## 2. Retrospective
+## 2. Refinement
+
+Doe de opdrachten die staan in [Refinement](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Refinement).
+
+## 3. Retrospect
 
 Afgelopen drie weken hebben jullie met een nieuw team samengewerkt aan het project. Hoe kun je deze samenwerking verder verbeteren, dat kun je mooi onderzoeken met een retrospective (ook een onderdeel van Scrum). 
 
@@ -34,10 +38,6 @@ Jullie gaan een retrospective met elkaar houden volgens een vast format. Lees op
 5. Close the retrospective - You and me (#102)
 
 Na deze retro ga je de `CONTRIBUTING.md` bijwerken op basis van de nieuwe afspraken. 
-
-## 3. Refinement
-
-Doe de opdrachten die staan in [Refinement](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Refinement).
 
 ## 4. Living standards
 
