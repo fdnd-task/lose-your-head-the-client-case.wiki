@@ -69,7 +69,7 @@ Zolang deze regel erin staat, moet de pagina volledig werken op basis van server
 5. Werkt het component naar behoren server-side? Verwijder dan `export const csr = false` en enhance het component stap voor stap:
    - Voeg `use:enhance` toe aan je `<form method="POST">` voor progressive enhancement (voorkomt full page reload, blijft werken als JS faalt).
    - Voeg waar nodig reactivity toe met runes (`$state`, `$derived`) voor directe feedback (bijv. optimistic UI, een teller, een toggle-state) zonder dat de server-functionaliteit verloren gaat.
-   - Gebruik `$effect` alleen waar het echt nodig is (bijv. focus zetten, een externe library initialiseren) — niet als vervanging voor `load()` of form actions.
+   - Gebruik `$effect` alleen waar het echt nodig is (bijv. een externe library initialiseren) — niet als vervanging voor `load()` of form actions.
 6. Noteer in je learning journal: wat deed je component vóór de enhancement (server-only), en wat voegt de JS-laag concreet toe?
 
 ##### Extra bronnen
