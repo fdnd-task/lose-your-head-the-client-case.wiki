@@ -10,7 +10,7 @@ Progressive enhancement helpt bij na te denken over wat server-side first hoort 
 
 ### Aanpak
 
-Jullie onderzoeken hoe bestaande FDND projecten werken met én zonder JavaScript, en passen dat vervolgens toe op jullie eigen project. Dat doen we in een aantal stappen:
+Jullie onderzoeken hoe bestaande FDND projecten werken met én zonder client-side JavaScript, en passen dat vervolgens toe op jullie eigen project. Dat doen we in een aantal stappen:
 
 1. Onderzoek met AI server-side first en Progressive Enhancement in SvelteKit
 2. Server-side first bouwen en vervolgens enhancen met reactivity en runes
