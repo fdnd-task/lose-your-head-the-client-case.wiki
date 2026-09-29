@@ -14,12 +14,10 @@ Progressive enhancement helpt bij na te denken over wat server-side first hoort 
 
 Jullie onderzoeken hoe bestaande FDND projecten werken met én zonder JavaScript, en passen dat vervolgens toe op jullie eigen project. Dat doen we in een aantal stappen:
 
-1. Wat is progressive enhancement en waarom is het belangrijk in SvelteKit?
-2. Onderzoek: welke features wel/niet werken zonder JavaScript
-3. Server-side first bouwen (`export const csr = false`)
-4. Enhancen met reactivity en runes
+1. Onderzoek Server Side First en Progressive Enhancement
+2. Server-side first bouwen en vervolgens enhancen met reactivity en runes
 
-#### 1. Wat is progressive enhancement?
+#### 1. Onderzoek Server-Side First & Progressive Ehancement
 
 SvelteKit is zo ontworpen dat pagina's en formulieren by default ook zonder JavaScript werken: navigatie via echte `<a>` links, formulieren via echte `<form>` POST- of GET-requests. JavaScript voegt daarna snelheid en interactiviteit toe (client-side routing, optimistic UI, reactivity), maar is niet verplicht om de core functionality te laten werken.
 
@@ -44,7 +42,7 @@ Bekijk in teams de volgende vijf FDND projecten.
    - Wordt er een JavaScript library gebruikt (bijvoorbeeld een interactieve kaart) zonder alternatieve tekst?
 4. Documenteer, in een issue bij het betreffende project, per feature die niet werkt zonder client side javascript: **wat** er niet werkt, **waarom** (technische oorzaak), en **hoe** dit opgelost zou kunnen worden volgens progressive enhancement (bijv. een `<form method="POST">` met een `use:enhance` in plaats van een losse click-handler, of data ophalen in `+page.server.js` in plaats van client-side).
 
-#### 2. Server-side first bouwen
+#### 2. Server-side first bouwen en vervolgens enhancen met reactivity en runes
 
 Voordat je een component enhanced en reactief maakt, zorg je ervoor dat het eerst server-side goed werkt. In SvelteKit forceer je dit door client-side rendering (en dus hydratation) voor een route uit te zetten:
 
