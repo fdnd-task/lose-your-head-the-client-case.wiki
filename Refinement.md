@@ -7,7 +7,7 @@ Over refinement en verloop van een sprint.
 ### Aanpak
 <!-- We schrijven in principe geen tutorials maar helpen ze op weg. -->
 
-Vorige sprint hebben we de [standup, scrum rollen en sprintplanning](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Projectinrichting) behandeld. Om een goede volgende sprintplanning uit te kunnen voeren is het belangrijk dat de stories op de backlog klaar zijn om opgepakt te worden. Dit wordt gedaan in een "refinement".
+Deze sprint hebben we de [standup, scrum rollen en sprintplanning](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Projectinrichting) behandeld. Om een goede volgende sprintplanning uit te kunnen voeren is het belangrijk dat de stories op de backlog klaar zijn om opgepakt te worden. Dit wordt gedaan in een "refinement".
 
 1. Refinement
 
