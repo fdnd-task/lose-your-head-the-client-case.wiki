@@ -15,32 +15,25 @@ We gaan vandaag aan de slag met een Design critique en de opzet van je SvelteKit
 
 ### SvelteKit opzet
 
-Tijdens de Design Critique nemen Justus, Dorien & Joost de SvelteKit opzet door die op github staat en schieten issues in waar nodig.
+Tijdens de Design Critique nemen Suus, Dorien & Justus de SvelteKit opzet door die op github staat en schieten issues in waar nodig.
 
 **🛠️ Opdracht** 
 
 1. Zorg dat de dev branch up to date is.
 
-<!-- Stuur inzichten, trends naar Justus -->
-
-#### Joost
+#### Suus
 - [Herstelkompas](https://github.com/fdnd-agency/herstelkompas)
-- [Designing for Recognition](https://github.com/fdnd-agency/designingforrecognition)
-- [Bajeslab](https://github.com/fdnd-agency/bajeslab)
 - [Buurtcampuskrant](https://github.com/fdnd-agency/buurtcampuskrant)
-- [Milledoni](https://github.com/fdnd-agency/milledoni)
 
 #### Dorien
-- [AdConnect](https://github.com/fdnd-agency/adconnect)
-- [Oncollaboration](https://github.com/fdnd-agency/oncollaboration)
+
 - [SnappThis](https://github.com/fdnd-agency/snappthis)
-- [Embassy of the Free Mind](https://github.com/fdnd-agency/embassyofthefreemind)
 
 #### Justus
-- [Civic Social Media Toolbox](https://github.com/fdnd-agency/civicsocialmediatoolbox)
+
 - [FootGuard](https://github.com/fdnd-agency/footguard)
 - [Nebula - Xplorer](https://github.com/fdnd-agency/nebulaxplorer)
-- [BijlmerChronicles](https://github.com/fdnd-agency/bijlmerchronicles)
+
 
 ### Design critique
 
