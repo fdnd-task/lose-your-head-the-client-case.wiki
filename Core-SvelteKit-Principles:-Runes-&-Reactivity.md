@@ -37,10 +37,10 @@ Bekijk in teams de volgende vijf FDND projecten.
 
 1. Open elke website twee keer: één keer normaal, één keer met JavaScript uitgeschakeld in de browser.
 2. Loop per project de belangrijkste interactieve features na (navigatie, filters, formulieren, zoeken, favorieten/like-knoppen, paginering, modals, etc.) en noteer in een tabel: welke features werken wél en welke niet werken zonder JS.
-3. Duik voor de features die het níet doen in de bijbehorende repository (). Zoek op:
-   - Wordt de state alleen met `$state`-achtige runes bijgehouden, zonder server-fallback?
+3. Duik voor de features die het níet doen in de bijbehorende repository. Zoek op:
+   - Wordt de state alleen client-side bijgehouden, zonder server-fallback?
    - Gebeurt de actie met een `on:click` handler die alleen client-side iets doet, in plaats van een `<form>` met een `action`/`load` functie?
-   - Wordt er client-side `fetch()` gedaan (bijv. in een `$effect` of `onMount`) in plaats van data server-side te laden via `load()`?
+   - Wordt er client-side `fetch()` in plaats van data server-side te laden via `load()`?
    - Wordt er een JavaScript library gebruikt (bijvoorbeeld een interactieve kaart) zonder alternatieve tekst?
 4. Documenteer, in een issue bij het betreffende project, per feature die niet werkt zonder client side javascript: **wat** er niet werkt, **waarom** (technische oorzaak), en **hoe** dit opgelost zou kunnen worden volgens progressive enhancement (bijv. een `<form method="POST">` met een `use:enhance` in plaats van een losse click-handler, of data ophalen in `+page.server.js` in plaats van client-side).
 
