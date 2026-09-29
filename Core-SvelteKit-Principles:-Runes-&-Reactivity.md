@@ -14,18 +14,30 @@ Progressive enhancement helpt bij na te denken over wat server-side first hoort 
 
 Jullie onderzoeken hoe bestaande FDND projecten werken met én zonder JavaScript, en passen dat vervolgens toe op jullie eigen project. Dat doen we in een aantal stappen:
 
-1. Onderzoek Server Side First en Progressive Enhancement
+1. Onderzoek met AI server-side first en Progressive Enhancement in SvelteKit
 2. Server-side first bouwen en vervolgens enhancen met reactivity en runes
 
-#### 1. Onderzoek Server-Side First & Progressive Ehancement
+#### 1. Onderzoek met AI server-side first & Progressive Ehancement in SvelteKit
 
-SvelteKit is zo ontworpen dat pagina's en formulieren by default ook zonder JavaScript werken: navigatie via echte `<a>` links, formulieren via echte `<form>` POST- of GET-requests. JavaScript voegt daarna snelheid en interactiviteit toe (client-side routing, optimistic UI, reactivity), maar is niet verplicht om de core functionality te laten werken.
+SvelteKit is zo ontworpen dat pagina's en formulieren by default ook zonder JavaScript werken: navigatie via echte <a> links, formulieren via echte <form> POST- of GET-requests. JavaScript voegt daarna snelheid en interactiviteit toe (client-side routing, optimistic UI, reactivity), maar is niet verplicht om de core functionality te laten werken.
 
-Reactivity in Svelte 5 wordt geregeld met **runes** (bijvoorbeeld; `$props`, `$state`, `$derived`, `$effect`). Dit is puur client-side gedrag: het bepaalt hoe de UI reageert ná het laden van JS, niet of een feature werkt zonder JS.
+Reactivity in Svelte 5 wordt geregeld met runes (bijvoorbeeld; $props, $state, $derived, $effect). Dit is puur client-side gedrag: het bepaalt hoe de UI reageert ná het laden van JS, niet of een feature werkt zonder JS.
+
+Bij het omarmen of eigen maken van een framework kan het ingewikkeld zijn grip te krijgen op deze onderliggende principes. Vandaag ga je met je team onderzoek doen naar SvelteKit principes en best-practices, met betrekking op server-side first en Progressive Enhancement. Hierbij ga je onder andere gebruik maken van large language models (LLM), dit zijn AI-modellen die getraind zijn op een dataset met voorbeelden met als doel waarschijnlijke antwoorden te genereren op basis van een prompt.
+
+Het is belangrijk dat je hierbij oefent met prompt engineering. Een eenvoudige prompt geeft simpelweg slechte resultaten, een regel die de opleiding SMP hanteert is: shit in, shit out. Door het toevoegen van extra context wordt het resultaat stukken beter maar dan nog moet je dingen nalopen op feitelijke correctheid, dit doe je door voorbeelden uit te proberen, op te zoeken of te vergelijken met de officiële SvelteKit documentatie.
+
+Bekijk deze prompt: _"Waarom werkt deze filter functie niet zonder JavaScript?"_ Een zeer eenvoudige prompt waarbij je waarschijnlijk een algemeen, weinig bruikbaar antwoord terugkrijgt. Door het toevoegen van rol oriëntatie, context, beperkingen en acties wordt het resultaat beter.
+
+Bekijk ter vergelijking eens de volgende prompt: _"Je bent senior Frontend Developer met een passie voor toegankelijkheid en progressive enhancement. Hieronder staat de code van een filter component in SvelteKit dat items filtert op categorie. Zonder JavaScript werkt het filter niet. Analyseer welke regels code hiervoor verantwoordelijk zijn, leg uit waarom dit gebeurt, en beschrijf hoe dit opgelost kan worden volgens het principe van progressive enhancement, bijvoorbeeld met een querystring en een load functie. [plak hier de code]"_
+
+Zie je het verschil? In het tweede voorbeeld is een rol opgenomen (senior frontend developer) met een specifieke voorkeur (passie voor toegankelijkheid en progressive enhancement). Het is specifiek (SvelteKit, filteren op categorie, progressive enhancement) en bevat concrete acties (code analyseren, oorzaak benoemen, oplossing beschrijven).
+
+**Nota Bene: Het is belangrijk in je achterhoofd te houden dat in feite alles wat een LLM genereert hallucinatie is en dus op feitelijke waarheid gecontroleerd moet worden.**
 
 **🛠️ Opdracht 1 (45 min)**
 
-Bekijk in teams de volgende vijf FDND projecten.
+Bekijk in teams de volgende drie FDND projecten.
 
 - https://africanair.org/ - [repo](https://github.com/fdnd-agency/africanair.org)
 - https://footguard.dev.fdnd.nl/ - [repo](https://github.com/fdnd-agency/footguard) (gebruik de test login)
@@ -33,12 +45,9 @@ Bekijk in teams de volgende vijf FDND projecten.
 
 1. Open elke website twee keer: één keer normaal, één keer met JavaScript uitgeschakeld in de browser.
 2. Loop per project de belangrijkste interactieve features na (navigatie, filters, formulieren, zoeken, favorieten/like-knoppen, paginering, modals, etc.) en noteer in een tabel: welke features werken wél en welke niet werken zonder JS.
-3. Duik voor de features die het níet doen in de bijbehorende repository. Zoek op:
-   - Wordt de state alleen client-side bijgehouden, zonder server-fallback?
-   - Gebeurt de actie met een `on:click` handler die alleen client-side iets doet, in plaats van een `<form>` met een `action`/`load` functie?
-   - Wordt er client-side `fetch()` in plaats van data server-side te laden via `load()`?
-   - Wordt er een JavaScript library gebruikt (bijvoorbeeld een interactieve kaart) zonder alternatieve tekst?
-4. Schrijf op het whiteboard, per feature die niet werkt zonder client side javascript: **wat** er niet werkt, **waarom** (technische oorzaak), en **hoe** dit opgelost zou kunnen worden volgens progressive enhancement (bijv. een `<form method="POST">` met een `use:enhance` in plaats van een losse click-handler, of data ophalen in `+page.server.js` in plaats van client-side).
+3. Zoek, voor de features die het níet doen, met hulp van de [AI Chat van de HvA](http://aichat.hva.nl/) per feature uit **waarom** (door welke code) het niet werkt, en **hoe** dit opgelost zou kunnen worden volgens het principe van progressive enhancement. [Hier nog verwijzen naar goede contextvolle prompts schrijven] 
+4. Schrijf op het whiteboard per feature de **wat**, **waarom** en **hoe** én de bijbehorende prompts op.
+
 
 #### 2. Server-side first bouwen en vervolgens enhancen met reactivity en runes
 
@@ -85,6 +94,7 @@ Zet de antwoorden in je learning journal:
 2. Welke van de vijf onderzochte FDND projecten had de meeste problemen zonder JavaScript, en wat was daarvan de technische oorzaak?
 3. Wat is het verschil tussen state die je met runes bijhoudt en state/data die via `load()` en form `actions` loopt?
 4. Hoe hielp het bouwen met `csr = false` je om betere keuzes te maken in je eigen component?
+5. Hoe kan je AI gebruiken om principes en best-practices van een framework te ontdekken?
 
 <!--
 
