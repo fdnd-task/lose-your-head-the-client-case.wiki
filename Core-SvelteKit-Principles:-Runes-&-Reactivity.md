@@ -15,7 +15,7 @@ Progressive enhancement helpt bij na te denken over wat server-side first hoort 
 Jullie onderzoeken hoe bestaande FDND projecten werken met én zonder JavaScript, en passen dat vervolgens toe op jullie eigen project. Dat doen we in een aantal stappen:
 
 1. Wat is progressive enhancement en waarom is het belangrijk in SvelteKit?
-2. Onderzoek: welke features werken wel/niet zonder JavaScript?
+2. Onderzoek: welke features wel/niet werken zonder JavaScript
 3. Server-side first bouwen (`export const csr = false`)
 4. Enhancen met reactivity en runes
 
