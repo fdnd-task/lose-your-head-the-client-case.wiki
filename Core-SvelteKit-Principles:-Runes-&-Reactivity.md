@@ -28,10 +28,8 @@ Reactivity in Svelte 5 wordt geregeld met **runes** (bijvoorbeeld; `$props`, `$s
 Bekijk in teams de volgende vijf FDND projecten.
 
 - https://africanair.org/ - [repo](https://github.com/fdnd-agency/africanair.org)
-- https://buurtcampuskrant.dev.fdnd.nl/ - [repo](https://github.com/fdnd-agency/buurtcampuskrant)
-- https://footguard.dev.fdnd.nl/ - [repo](https://github.com/fdnd-agency/footguard) (vraag een login aan team Footguard)
-- https://herstelkompas.dev.fdnd.nl/ - [repo](https://github.com/fdnd-agency/herstelkompas)
-- https://toolgankelijk.dev.fdnd.nl/ - [repo](https://github.com/fdnd-agency/toolgankelijk) (vraag een login aan team Toolgankelijk)
+- https://footguard.dev.fdnd.nl/ - [repo](https://github.com/fdnd-agency/footguard) (gebruik de test login)
+- https://toolgankelijk.dev.fdnd.nl/ - [repo](https://github.com/fdnd-agency/toolgankelijk) (gebruik de test login)
 
 1. Open elke website twee keer: één keer normaal, één keer met JavaScript uitgeschakeld in de browser.
 2. Loop per project de belangrijkste interactieve features na (navigatie, filters, formulieren, zoeken, favorieten/like-knoppen, paginering, modals, etc.) en noteer in een tabel: welke features werken wél en welke niet werken zonder JS.
@@ -40,7 +38,7 @@ Bekijk in teams de volgende vijf FDND projecten.
    - Gebeurt de actie met een `on:click` handler die alleen client-side iets doet, in plaats van een `<form>` met een `action`/`load` functie?
    - Wordt er client-side `fetch()` in plaats van data server-side te laden via `load()`?
    - Wordt er een JavaScript library gebruikt (bijvoorbeeld een interactieve kaart) zonder alternatieve tekst?
-4. Documenteer, in een issue bij het betreffende project, per feature die niet werkt zonder client side javascript: **wat** er niet werkt, **waarom** (technische oorzaak), en **hoe** dit opgelost zou kunnen worden volgens progressive enhancement (bijv. een `<form method="POST">` met een `use:enhance` in plaats van een losse click-handler, of data ophalen in `+page.server.js` in plaats van client-side).
+4. Schrijf op het whiteboard, per feature die niet werkt zonder client side javascript: **wat** er niet werkt, **waarom** (technische oorzaak), en **hoe** dit opgelost zou kunnen worden volgens progressive enhancement (bijv. een `<form method="POST">` met een `use:enhance` in plaats van een losse click-handler, of data ophalen in `+page.server.js` in plaats van client-side).
 
 #### 2. Server-side first bouwen en vervolgens enhancen met reactivity en runes
 
