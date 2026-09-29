@@ -33,7 +33,7 @@ Zie je het verschil? In het tweede voorbeeld is een rol opgenomen (senior fronte
 
 **Nota Bene: Het is belangrijk in je achterhoofd te houden dat in feite alles wat een LLM genereert hallucinatie is en dus op feitelijke waarheid gecontroleerd moet worden.**
 
-**🛠️ Opdracht 1 (45 min)**
+**🛠️ Opdracht 1 (60 min)**
 
 Bekijk in teams de volgende drie FDND projecten:
 
@@ -57,7 +57,7 @@ export const csr = false;
 
 Zolang deze regel erin staat, moet de pagina volledig werken op basis van server-rendering en normale form submits. Dit dwingt je om de logica in `load()`, form `actions`, en server-side redirects te zetten in plaats van in client-side state.
 
-**🛠️ Opdracht 2 (75 min)**
+**🛠️ Opdracht 2 (120 min)**
 1. Kies uit je eigen project één interactief component, bestaand of nieuw (bijv. een filter, een like-knop, een zoekveld, een formulier, een comment-sectie).
 2. Zet in de bijbehorende route `export const csr = false` in `+page.server.js`.
 3. Bouw of herbouw het component zó dat het volledig server-side werkt:
