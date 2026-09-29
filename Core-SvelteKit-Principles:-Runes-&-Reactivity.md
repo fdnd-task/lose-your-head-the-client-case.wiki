@@ -21,7 +21,7 @@ Jullie onderzoeken hoe bestaande FDND projecten werken met én zonder JavaScript
 
 SvelteKit is zo ontworpen dat pagina's en formulieren by default ook zonder JavaScript werken: navigatie via echte <a> links, formulieren via `POST-requests` of `GET-requests`. JavaScript voegt daarna snelheid en interactiviteit toe (client-side routing, optimistic UI, reactivity), maar is niet verplicht om de core functionality te laten werken.
 
-Reactivity in Svelte 5 wordt geregeld met runes (bijvoorbeeld; $props, $state, $derived, $effect). Dit is puur client-side gedrag: het bepaalt hoe de UI reageert ná het laden van JS, niet of een feature werkt zonder JS.
+Reactivity in Svelte 5 wordt geregeld met runes (bijvoorbeeld; `$props()`, `$state()`, `$derived()` en `$effect()`). Dit is puur client-side gedrag: het bepaalt hoe de UI reageert ná het laden van JS, niet of een feature werkt zonder JS.
 
 Bij het omarmen of eigen maken van een framework kan het ingewikkeld zijn grip te krijgen op deze onderliggende principes. Vandaag ga je met je team onderzoek doen naar SvelteKit principes en best-practices, met betrekking op server-side first en Progressive Enhancement. Hierbij ga je onder andere gebruik maken van large language models (LLM), dit zijn AI-modellen die getraind zijn op een dataset met voorbeelden met als doel waarschijnlijke antwoorden te genereren op basis van een prompt.
 
