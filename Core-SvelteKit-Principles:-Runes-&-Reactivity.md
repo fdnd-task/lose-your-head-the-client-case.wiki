@@ -10,20 +10,21 @@ Progressive enhancement helpt bij na te denken over wat server-side first hoort 
 
 ### Aanpak
 
-Jullie onderzoeken hoe bestaande FDND projecten werken met én zonder client-side JavaScript, en passen dat vervolgens toe op jullie eigen project. Dat doen we in een aantal stappen:
+Jullie onderzoeken hoe bestaande FDND projecten werken met én zonder client-side JavaScript, en passen dat vervolgens toe op jullie eigen project. Dat doen we in twee stappen:
 
 1. Onderzoek met AI server-side first en Progressive Enhancement in SvelteKit
 2. Server-side first bouwen en vervolgens enhancen met reactivity en runes
 
 ### 1. Onderzoek met AI server-side first & Progressive Ehancement in SvelteKit
 
-SvelteKit is zo ontworpen dat pagina's en formulieren by default ook zonder JavaScript werken: navigatie via echte <a> links, formulieren via `POST-requests` of `GET-requests`. JavaScript voegt daarna snelheid en interactiviteit toe (client-side routing, optimistic UI, reactivity), maar is niet verplicht om de core functionality te laten werken.
+SvelteKit is zo ontworpen dat pagina's en formulieren ook zonder client-side JavaScript kunnen werken: navigatie via echte <a> links, formulieren via `POST-requests` of `GET-requests`. JavaScript voegt daarna snelheid en interactiviteit toe (client-side routing, optimistic UI, reactivity), maar is niet verplicht om de core functionality te laten werken.
 
-Reactivity in Svelte 5 wordt geregeld met runes (bijvoorbeeld; `$props()`, `$state()`, `$derived()` en `$effect()`). Dit is puur client-side gedrag: het bepaalt hoe de UI reageert ná het laden van JS, niet of een feature werkt zonder JS.
+Reactivity in Svelte 5 wordt geregeld met runes (bijvoorbeeld; `$props()`, `$state()`, `$derived()` en `$effect()`). Reactivity is puur client-side gedrag: het bepaalt hoe de UI reageert ná het laden van client-side JavaScript.
 
-Bij het omarmen of eigen maken van een framework kan het ingewikkeld zijn grip te krijgen op deze onderliggende principes. Vandaag ga je met je team onderzoek doen naar SvelteKit principes en best-practices, met betrekking op server-side first en Progressive Enhancement. Hierbij ga je onder andere gebruik maken van large language models (LLM), dit zijn AI-modellen die getraind zijn op een dataset met voorbeelden met als doel waarschijnlijke antwoorden te genereren op basis van een prompt.
+Bij het eigen maken van een framework kan het ingewikkeld zijn grip te krijgen op deze onderliggende principes. Vandaag ga je met je team onderzoek doen naar hoe je met SvelteKit volgens het Progressive Enhancement principe je website server-side first kan opzetten en vervolgens kan enhancen met client-side JavaScript (Reactivity). Hierbij ga je onder andere gebruik maken van large language models (LLM), dit zijn AI-modellen die getraind zijn op een dataset met voorbeelden met als doel waarschijnlijke antwoorden te genereren op basis van een prompt.
 
-Het is belangrijk dat je hierbij oefent met prompt engineering. Een eenvoudige prompt geeft simpelweg slechte resultaten, een regel die de opleiding SMP hanteert is: shit in, shit out. Door het toevoegen van extra context wordt het resultaat stukken beter maar dan nog moet je dingen nalopen op feitelijke correctheid, dit doe je door voorbeelden uit te proberen, op te zoeken of te vergelijken met de officiële SvelteKit documentatie.
+Het is belangrijk dat je oefent met prompt engineering. Een eenvoudige prompt geeft simpelweg slechte resultaten, een regel die de opleiding SMP hanteert is: shit in, shit out. Dit past niet bij de kwaliteit die wij nastreven als het gaat om Frontend code!
+Door het toevoegen van extra context wordt het resultaat stukken beter maar dan nog moet je dingen nalopen op feitelijke correctheid, dit doe je door voorbeelden uit te proberen, op te zoeken of te vergelijken met de officiële SvelteKit documentatie.
 
 Bekijk deze prompt: _"Waarom werkt deze filter functie niet zonder JavaScript?"_ Een zeer eenvoudige prompt waarbij je waarschijnlijk een algemeen, weinig bruikbaar antwoord terugkrijgt. Door het toevoegen van rol oriëntatie, context, beperkingen en acties wordt het resultaat beter.
 
@@ -31,7 +32,7 @@ Bekijk ter vergelijking eens de volgende prompt: _"Je bent senior Frontend Devel
 
 Zie je het verschil? In het tweede voorbeeld is een rol opgenomen (senior frontend developer) met een specifieke voorkeur (passie voor toegankelijkheid en progressive enhancement). Het is specifiek (SvelteKit, filteren op categorie, progressive enhancement) en bevat concrete acties (code analyseren, oorzaak benoemen, oplossing beschrijven).
 
-**Nota Bene: Het is belangrijk in je achterhoofd te houden dat in feite alles wat een LLM genereert hallucinatie is en dus op feitelijke waarheid gecontroleerd moet worden.**
+**Nota Bene: het is belangrijk in je achterhoofd te houden dat in feite alles wat een LLM genereert hallucinatie is en dus op feitelijke waarheid gecontroleerd moet worden.**
 
 **🛠️ Opdracht 1 (60 min)**
 
@@ -48,7 +49,7 @@ Bekijk in teams de volgende drie FDND projecten:
 
 ### 2. Server-side first bouwen en vervolgens enhancen met reactivity en runes
 
-Voordat je een component enhanced en reactief maakt, zorg je ervoor dat het eerst server-side goed werkt. In SvelteKit forceer je dit door client-side rendering (en dus hydratation) voor een route uit te zetten:
+Voordat je een component enhanced, ofwel reactief maakt, zorg je ervoor dat het eerst server-side goed werkt. In SvelteKit forceer je dit door client-side rendering (en dus hydration) voor een route uit te zetten:
 
 ```js
 // +page.server.js
@@ -80,6 +81,7 @@ Zolang deze regel erin staat, moet de pagina volledig werken op basis van server
 - [web.dev: Learn Progressive Enhancement](https://web.dev/learn/design/progressive-enhancement/)
 - [SvelteKit: Progressive enhancement](https://svelte.dev/docs/kit/form-actions#Progressive-enhancement)
 - [SvelteKit: Page options - csr](https://svelte.dev/docs/kit/page-options#csr)
+- [SvelteKit: Hydration](https://svelte.dev/docs/kit/glossary#Hydration)
 - [Svelte 5: $state rune](https://svelte.dev/docs/svelte/$state)
 - [Svelte 5: $derived rune](https://svelte.dev/docs/svelte/$derived)
 - [Svelte 5: $effect rune](https://svelte.dev/docs/svelte/$effect)
