@@ -10,9 +10,10 @@ Terugkijken op de afgelopen 3 weken, wat heb je allemaal geleerd en wat kun je d
 
 Jullie hebben de sprint review achter de rug, dus nu is het tijd om te reflecteren op de samenwerking de afgelopen drie weken. Vandaag gaan jullie aan de slag met de volgende onderdelen:
 
-1. Mappen van bewijstlast
+1. Mappen van bewijslast
 2. Retrospective
-3. Living standards
+3. Refinement
+4. Living standards
 
 ## 1. Mappen van bewijslast
 
@@ -28,7 +29,7 @@ Jullie gaan een retrospective met elkaar houden volgens een vast format. Lees op
 
 1. Set the stage - Round of admiration (#76) 
 2. Gather Data - The good the bad and the ugly (#121)
-3. Generate insights - Wish grantedn (#50)
+3. Generate insights - Wish granted (#50)
 4. Decide what to do - Pitch (#73)
 5. Close the retrospective - You and me (#102)
 
