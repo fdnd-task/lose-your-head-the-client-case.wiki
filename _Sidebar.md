@@ -11,3 +11,4 @@
 9. [Typografie in Web design](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Typografie-in-Web-design)
 10. [Wrap up](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Wrap%E2%80%90up)
 11. [Retrospect](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Retrospect)
+12. [Refinement](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Refinement)
