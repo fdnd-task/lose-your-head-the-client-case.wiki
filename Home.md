@@ -21,7 +21,7 @@ Deze leertaak wordt behandeld in Sprint 14. er worden verschillende workshops aa
 - [Informatiearchitectuur ](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/informatie-architectuur)
 - [Code & Design-review - week 1](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/code-&-design-review-week-1)
 - [Styleguide en kleur](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/styleguide-en-kleur)
-- [Core SvelteKit principes](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/core-svelteKit-principes)
+- [Core SvelteKit Principles: Runes & Reactivity](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Core-SvelteKit-Principles:-Runes-&-Reactivity)
 - [Code & Design-review - week 2](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/code-&-design-review-week-2)
 - [Typografie in Web design](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/typografie-in-Web-design)
 - [Wrap up](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/wrap%E2%80%90up)
