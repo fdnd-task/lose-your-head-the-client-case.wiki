@@ -9,9 +9,7 @@ Over refinement en verloop van een sprint.
 
 Deze sprint hebben we de [standup, scrum rollen en sprintplanning](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Projectinrichting) behandeld. Om een goede volgende sprintplanning uit te kunnen voeren is het belangrijk dat de stories op de backlog klaar zijn om opgepakt te worden. Dit wordt gedaan in een "refinement".
 
-1. Refinement
-
-### 1. Refinement
+### Refinement
 
 Om ervoor te zorgen dat stories _echt_ klaar zijn om gepland te kunnen worden in de sprintplanning doen we een refinement. In deze meeting zorg je met elkaar ervoor dat de stories die nog op de backlog staan duidelijk zijn omschreven, gepokerd zijn en voldoen aan de Definition of Ready (die je samen hebt afgesproken).
 
