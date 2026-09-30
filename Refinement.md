@@ -11,7 +11,7 @@ Deze sprint hebben we de [standup, scrum rollen en sprintplanning](https://githu
 
 ### Refinement
 
-Om ervoor te zorgen dat stories _echt_ klaar zijn om gepland te kunnen worden in de sprintplanning doen we een refinement. In deze meeting zorg je met elkaar ervoor dat de stories die nog op de backlog staan duidelijk zijn omschreven, gepokerd zijn en voldoen aan de Definition of Ready (die je samen hebt afgesproken).
+Om ervoor te zorgen dat stories _echt_ klaar zijn om gepland te kunnen worden in de sprintplanning doen we een refinement. In deze meeting zorg je met elkaar ervoor dat de stories die op de backlog staan duidelijk zijn omschreven, gepokerd zijn en voldoen aan de Definition of Ready (die je samen hebt afgesproken).
 
 **🛠️ Opdracht 1 - DoR en DoD (30 min)**  
 
