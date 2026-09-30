@@ -36,9 +36,9 @@ Zie je het verschil? In het tweede voorbeeld is een rol opgenomen (senior fronte
 
 Bekijk in teams de volgende drie FDND projecten:
 
-- https://africanair.org/ - [repo](https://github.com/fdnd-agency/africanair.org)
-- https://footguard.dev.fdnd.nl/ - [repo](https://github.com/fdnd-agency/footguard) (gebruik de test login)
-- https://toolgankelijk.dev.fdnd.nl/ - [repo](https://github.com/fdnd-agency/toolgankelijk) (gebruik de test login)
+- https://africanair.org/ - [repo](https://github.com/fdnd-agency/africanair.org/tree/dev)
+- https://footguard.dev.fdnd.nl/ - [repo](https://github.com/fdnd-agency/footguard/tree/dev)
+- https://toolgankelijk.dev.fdnd.nl/ - [repo](https://github.com/fdnd-agency/toolgankelijk/tree/dev) (gebruik de test login)
 
 1. Open elke website twee keer: één keer normaal, één keer met JavaScript uitgeschakeld in de browser.
 2. Loop per project de belangrijkste interactieve features na (navigatie, filters, formulieren, zoeken, favorieten/like-knoppen, paginering, modals, etc.) en noteer in een tabel: welke features werken wél en welke niet werken zonder JS.
