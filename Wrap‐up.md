@@ -145,7 +145,7 @@ Portflow bewijslast:
 8. S14: Sprint review (na sprint review)
 9. S14: ...
 
-We doen dan ook een kampvuursessie met een docent erbij. 
+We doen dan ook een "kampvuursessie" met een docent erbij. 
 
 #### Extra bronnen
 <!-- Extra links voor documentatie en tutorials -->
