@@ -22,22 +22,22 @@ Tijdens de Design Critique nemen Suus, Dorien & Justus de SvelteKit opzet door d
 1. Zorg dat de dev branch up to date is.
 
 #### Dorien
-[Africanair.org](https://github.com/fdnd-agency/africanair.org)
-[Buurtcampuskrant](https://github.com/fdnd-agency/buurtcampuskrant)
-[Footguard](https://github.com/fdnd-agency/footguard)
-[Herstelkompas](https://github.com/fdnd-agency/herstelkompas)
-[HvanA.nl Barometer](https://github.com/fdnd-agency/hvanabarometer)
+- [Africanair.org](https://github.com/fdnd-agency/africanair.org)
+- [Buurtcampuskrant](https://github.com/fdnd-agency/buurtcampuskrant)
+- [Footguard](https://github.com/fdnd-agency/footguard)
+- [Herstelkompas](https://github.com/fdnd-agency/herstelkompas)
+- [HvanA.nl Barometer](https://github.com/fdnd-agency/hvanabarometer)
 
 #### Justus
-[Preludefonds Instrumentenuitleen](https://github.com/fdnd-agency/preludefondsinstrumentenuitleen)
-[Prologg](https://github.com/fdnd-agency/prologg)
-[Q42 Museumplatform](https://github.com/fdnd-agency/q42museumplatform)
-[Quickscan Dashboard](https://github.com/fdnd-agency/quickscandashboard)
-[SnappThis](https://github.com/fdnd-agency/snappthis)
+- [Preludefonds Instrumentenuitleen](https://github.com/fdnd-agency/preludefondsinstrumentenuitleen)
+- [Prologg](https://github.com/fdnd-agency/prologg)
+- [Q42 Museumplatform](https://github.com/fdnd-agency/q42museumplatform)
+- [Quickscan Dashboard](https://github.com/fdnd-agency/quickscandashboard)
+- [SnappThis](https://github.com/fdnd-agency/snappthis)
 
 #### Suus
-[Toolgankelijk](https://github.com/fdnd-agency/toolgankelijk)
-[Nebula Xplorer](https://github.com/fdnd-agency/hvanabarometer)
+- [Toolgankelijk](https://github.com/fdnd-agency/toolgankelijk)
+- [Nebula Xplorer](https://github.com/fdnd-agency/hvanabarometer)
 
 ### Design critique
 
