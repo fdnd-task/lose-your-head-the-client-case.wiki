@@ -21,19 +21,23 @@ Tijdens de Design Critique nemen Suus, Dorien & Justus de SvelteKit opzet door d
 
 1. Zorg dat de dev branch up to date is.
 
-#### Suus
-- [Herstelkompas](https://github.com/fdnd-agency/herstelkompas)
-- [Buurtcampuskrant](https://github.com/fdnd-agency/buurtcampuskrant)
-
 #### Dorien
-
-- [SnappThis](https://github.com/fdnd-agency/snappthis)
+[Africanair.org](https://github.com/fdnd-agency/africanair.org)
+[Buurtcampuskrant](https://github.com/fdnd-agency/buurtcampuskrant)
+[Footguard](https://github.com/fdnd-agency/footguard)
+[Herstelkompas](https://github.com/fdnd-agency/herstelkompas)
+[HvanA.nl Barometer](https://github.com/fdnd-agency/hvanabarometer)
 
 #### Justus
+[Preludefonds Instrumentenuitleen](https://github.com/fdnd-agency/preludefondsinstrumentenuitleen)
+[Prologg](https://github.com/fdnd-agency/prologg)
+[Q42 Museumplatform](https://github.com/fdnd-agency/q42museumplatform)
+[Quickscan Dashboard](https://github.com/fdnd-agency/quickscandashboard)
+[SnappThis](https://github.com/fdnd-agency/snappthis)
 
-- [FootGuard](https://github.com/fdnd-agency/footguard)
-- [Nebula - Xplorer](https://github.com/fdnd-agency/nebulaxplorer)
-
+#### Suus
+[Toolgankelijk](https://github.com/fdnd-agency/toolgankelijk)
+[Nebula Xplorer](https://github.com/fdnd-agency/hvanabarometer)
 
 ### Design critique
 
@@ -71,5 +75,3 @@ Zet de antwoorden in je learning journal.
 
 - Wat betekenen de Good Design principes 4, 8 en 10 in je eigen woorden?
 - Hoe hebben ze geholpen je ontwerp beter te maken?
-
-<!-- Een drietal vragen die ze kunnen opnemen in hun learning journal, waar de squadleaders dan weer op terug komen op vrijdag. -->
