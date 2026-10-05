@@ -19,6 +19,12 @@ Een goede uitleg en voorbeelden staan beschreven op de website [A Variable Fonts
 
 <video src="https://github.com/user-attachments/assets/05950efd-ec27-4466-8be5-28c917083561">
 
+<video controles loop>
+  <source src="[/shared-assets/videos/flower.webm" type="video/webm](https://github.com/user-attachments/assets/05950efd-ec27-4466-8be5-28c917083561)" />
+</video>
+
+
+
 ### Variable fonts animeren met CSS
 
 1. Check de fonts die je nu in je project hebt met wakamaifondue.com.Bestudeer de eigenschappen van de fonts: Wat voor fonts gebruik jij in je project? WOFF? WOFF2? Hoeveel KB? 
