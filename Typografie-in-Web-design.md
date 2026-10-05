@@ -19,8 +19,8 @@ Een goede uitleg en voorbeelden staan beschreven op de website [A Variable Fonts
 
 <video src="https://github.com/user-attachments/assets/05950efd-ec27-4466-8be5-28c917083561">
 
-<video controles loop>
-  <source src="[/shared-assets/videos/flower.webm" type="video/webm](https://github.com/user-attachments/assets/05950efd-ec27-4466-8be5-28c917083561)" />
+<video loop>
+  <source src="https://github.com/user-attachments/assets/05950efd-ec27-4466-8be5-28c917083561" />
 </video>
 
 
