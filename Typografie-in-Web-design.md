@@ -18,7 +18,7 @@ Met variable fonts is het mogelijk om verschillende variaties van een lettertype
 Een goede uitleg en voorbeelden staan beschreven op de website [A Variable Fonts Primer](https://variablefonts.io)
 
 <video loop>
-  <source src="https://github.com/user-attachments/assets/05950efd-ec27-4466-8be5-28c917083561" />
+  <source src="https://github-production-user-asset-6210df.s3.amazonaws.com/1391509/665755814-05950efd-ec27-4466-8be5-28c917083561.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20261005%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261005T160858Z&X-Amz-Expires=300&X-Amz-Signature=f8fb51fe360135591bb3ac0beb58027cafde6d2864ab34422898aabab11b56bf&X-Amz-SignedHeaders=host&response-content-type=video%2Fquicktime" />
 </video>
 
 
@@ -35,7 +35,7 @@ Gebruik de tutorial [Interactivity and Animation with Variable Fonts van Mandy M
 
 
 ## Modular scale
-Modular scale geeft de verhouding weer van de typografische hiërarchie. 
+Een Modular scale is een getal dat de verhouding weergeeft van de typografische hiërarchie. 
 
 <img width="940" height="593" alt="image" src="https://github.com/user-attachments/assets/660e3110-907a-4e00-abd5-81372aa43726" />
 
