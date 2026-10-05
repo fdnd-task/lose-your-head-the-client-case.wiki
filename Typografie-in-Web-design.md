@@ -13,9 +13,16 @@ Daarna gaan we in de les experimenteren met _variable fonts_. Daarna ga je met j
 
 
 ## Variable fonts
-Met variable fonts is het mogelijk om verschillende variaties van een lettertype in één enkel bestand te integreren. In plaats van een apart lettertypebestand voor elke breedte, het gewicht of elke stijl.
+Met variable fonts is het mogelijk om verschillende variaties van een lettertype in één enkel bestand te integreren. In plaats van een apart lettertypebestand voor elke breedte, het gewicht of elke stijl. Hiermee kan je bijvoorbeeld mooi animeren en hoef je minder fonts types te laden, wat goed is voor de performance. 
+
+
+https://github.com/user-attachments/assets/bfef1a0a-cd7c-4189-bfc4-02876a39c821
+
+
 
 Een goede uitleg en voorbeelden staan beschreven op de website [A Variable Fonts Primer](https://variablefonts.io)
+
+Ook een mooie uitleg met code voorbeelden is te lezen op [An Introduction to Variable Fonts](https://24ways.org/2019/an-introduction-to-variable-fonts)
 
 
 
