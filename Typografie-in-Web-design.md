@@ -51,9 +51,9 @@ In het artikel [More Meaningful Typography](https://alistapart.com/article/more-
 
 
 1. Maak met je team 3 variaties waarbij je verschillende modular scales toepast op jullie opdracht. Gebruik hiervoor de website [Typescale.com](https://typescale.com).
-Tip: Niet te voorzichtig, laat heel verschillende uitwerkingen zien, dan krijg je weer nieuwe ideeen, en wordt je goed in ontwerpkeuzes overbrengen …
+<br>Tip: Niet te voorzichtig, laat heel verschillende uitwerkingen zien, dan krijg je weer nieuwe ideeen, en wordt je goed in ontwerpkeuzes overbrengen …
 2. Zet de variaties naast elkaar in Figma en noteer de scale. 
 3. Bespreek de variaties en bedenk met je team wat je wil toevoegen aan jullie styleguide, en/of aan de opdrachtgever wil presenteren. 
 4. Verwerk de modular scale in de global stylesheet 
-Tip: je kan `clamp()` gebruiken om een minimale, optimale en maximale waarde mee te geven
+<br>Tip: je kan `clamp()` gebruiken om een minimale, optimale en maximale waarde mee te geven
 
