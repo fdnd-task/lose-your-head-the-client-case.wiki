@@ -8,7 +8,8 @@ Waarin je (meer) leert over lettertypes, hierarchie, schaal, font-pairing en toe
 ### Aanpak
 In deze workshop krijg je een quiz met 9 vragen over web typografie. Weet jij de basisregels voor goede leesbare teksten nog? Hoe werkt de font-stack, en hoeveel font, text en fragmentation properties ken je al?
 
-Daarna gaan we in de les experimenteren met _variable fonts_, En ga je met je team experimenteren met de _Modular Scale_ en toepassen op de opdracht van de opdrachtgever. 
+Daarna gaan we in de les experimenteren met _variable fonts_.
+Tot slot ga je met je team experimenteren met de _Modular Scale_ en toepassen op de opdracht van de opdrachtgever. 
 
 
 
