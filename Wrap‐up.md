@@ -82,16 +82,17 @@ Gaan we samen maken
 
 Het doel van de sprint review is het verzamelen van feedback, het bespreken van voortgang en het vooruitkijken naar de volgende sprint. Met de feedback die je verzamelt tijdens de sprint review kun je de prioriteit op je projectboard bijwerken. 
 
-Vraag: Wat neem je mee naar de volgende sprint? Denk ook aan werk uit jaar 1 teams, je kunt pareltjes meenemen in je eigen project. 
+Vraag: Wat neem je mee naar de volgende sprint? <!-- Denk ook aan werk uit jaar 1 teams, je kunt pareltjes meenemen in je eigen project.->
 
 
 **🛠️ Voorbereiding presentaties (30 min)**  
 
-1. Stel een agenda op, bereid vragen voor
+1. Stel een agenda op, bereid vragen voor die jullie aan de opdrachtgever willen stellen. Waar wil je feedback op? Jullie hebben in de styleguide het kleurenpalet uitgebreid, en met de modular scale variaties gemaakt voor de typografische hiërarchie, vergeet dit niet mee te nemen in de presentatie.
 2. Verdeel de rollen die je inneemt als je presenteert, bijv. wie presenteert, wie notuleert etc. 
-3. Bekijk het werk van eerstejaars en bepaal hoe dit wordt opgenomen
-4. Kies een laptop waarop gepresenteert wordt en zorg ervoor dat alles werkt dat je wilt laten zien
-5. Bereid alvast een mail voor met de agenda, een uitleg wat de opdrachtgever te wachten staat tijdens de sprint review (korte email)
+3. Kies een laptop waarop gepresenteerd wordt en zorg ervoor dat alles werkt dat je wilt laten zien
+4. Bereid alvast een mail voor met de agenda, een uitleg wat de opdrachtgever te wachten staat tijdens de sprint review (korte email)
+
+<!- 3. Bekijk het werk van eerstejaars en bepaal hoe dit wordt opgenomen-->
 
 **🛠️ Presentaties (15 min per team)**
 
