@@ -2,8 +2,7 @@
 
 ## Wrap-up
 <!-- Leuke intro -->
-
- Hoe ver ben je gekomen? Laatste dingen afmaken, elkaar helpen, documentatie op orde brengen, sprint review voorbereiden.
+Hoe ver ben je gekomen? Laatste dingen afmaken, elkaar helpen, documentatie op orde brengen, sprint review voorbereiden.
 
 ### Aanpak
 <!-- We schrijven in principe geen tutorials maar helpen ze op weg. -->
@@ -82,7 +81,8 @@ Gaan we samen maken
 
 Het doel van de sprint review is het verzamelen van feedback, het bespreken van voortgang en het vooruitkijken naar de volgende sprint. Met de feedback die je verzamelt tijdens de sprint review kun je de prioriteit op je projectboard bijwerken. 
 
-Vraag: Wat neem je mee naar de volgende sprint? <!-- Denk ook aan werk uit jaar 1 teams, je kunt pareltjes meenemen in je eigen project.->
+Vraag: Wat neem je mee naar de volgende sprint? 
+<!-- Denk ook aan werk uit jaar 1 teams, je kunt pareltjes meenemen in je eigen project.->
 
 
 **🛠️ Voorbereiding presentaties (30 min)**  
