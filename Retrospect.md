@@ -82,3 +82,12 @@ Zet de antwoorden in je learning journal.
 - Beschrijf hoe het format heeft geholpen bij je retrospective?
 - Benoem de inzichten die je hebt en die je voortaan anders wilt aanpakken
 - Wat heb je geleerd van je living standards oefening?
+
+## 5. Checkout (16:45)
+
+Voeg een portflow vrij tekst veld item toe en doe een reflectie (max 1 A4): Welke capaciteiten en beperkingen ben je van jezelf tegengekomen tijdens de retro, hoe heb je het vermogen van anderen gewaardeerd en is het gelukt deze zaken bespreekbaar te maken.
+
+Voeg ook een link toe naar je ge-update `CONTRIBUTING.md` bestand.
+
+Noem het: “S14: Retrospect” en koppel deze aan Lerend Vermogen 3.5.3!
+
