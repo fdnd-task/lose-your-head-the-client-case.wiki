@@ -8,12 +8,12 @@ Waarin je (meer) leert over lettertypes, hierarchie, schaal, font-pairing en toe
 ### Aanpak
 In deze workshop krijg je een quiz met 9 vragen over web typografie. Weet jij de basisregels voor goede leesbare teksten nog? Hoe werkt de font-stack, en hoeveel font, text en fragmentation properties ken je al?
 
-Daarna gaan we in de les experimenteren met _variable fonts_. Daarna ga je met je team experimenteren met de Modular Scale en toepassen op de opdracht van de opdrachtgever. 
+Daarna gaan we in de les experimenteren met _variable fonts_, En ga je met je team experimenteren met de _Modular Scale_ en toepassen op de opdracht van de opdrachtgever. 
 
 
 
 ## Variable fonts
-Met variable fonts is het mogelijk om verschillende variaties van een lettertype in één enkel bestand te integreren. In plaats van een apart lettertypebestand voor elke breedte, het gewicht of elke stijl. Hiermee kan je bijvoorbeeld mooi animeren en hoef je minder verschillende variaties van hetzelfde font te laden, wat goed is voor de performance. 
+Met variable fonts is het mogelijk om verschillende variaties van een lettertype in één enkel bestand te integreren. In plaats van een apart lettertypebestand voor elke breedte, het gewicht of elke stijl van een font, zit het in 1 bestand. Hiermee kan je bijvoorbeeld mooi animeren en hoef je minder verschillende variaties van hetzelfde font te laden, wat goed is voor de performance. 
 
 
 https://github.com/user-attachments/assets/bfef1a0a-cd7c-4189-bfc4-02876a39c821
@@ -22,7 +22,7 @@ https://github.com/user-attachments/assets/bfef1a0a-cd7c-4189-bfc4-02876a39c821
 
 Een goede uitleg en voorbeelden staan beschreven op de website [A Variable Fonts Primer](https://variablefonts.io)
 
-Ook een mooie uitleg met code voorbeelden is te lezen op [An Introduction to Variable Fonts](https://24ways.org/2019/an-introduction-to-variable-fonts)
+Ook een duidelijke uitleg met code voorbeelden is te lezen op [An Introduction to Variable Fonts](https://24ways.org/2019/an-introduction-to-variable-fonts)
 
 
 
@@ -31,18 +31,18 @@ Ook een mooie uitleg met code voorbeelden is te lezen op [An Introduction to Var
 ### Variable fonts animeren met CSS
 
 1. Check de fonts die je nu in je project hebt met [wakamaifondue.com](https://wakamaifondue.com). Bestudeer de eigenschappen van de fonts: Wat voor fonts gebruik jij in je project? WOFF? WOFF2? Hoeveel KB? 
-2. Is een van de fonts een variable font? Zo niet, zoek dan een variable font om mee te animeren. Bv op fonts.google.com
-3. Analyseer de variable axes van het variable font.
-4. Maak de HTML, laad het font en gebruik de font-variation-settings in CSS om het font te animeren.
+2. Is een van de fonts een _variable font_? Zo niet, zoek dan een _variable font_ om mee te animeren. Bv op fonts.google.com
+3. Analyseer de _variable axes_ van het font.
+4. Maak de HTML, laad het font en gebruik de _font-variation-settings_ in CSS om het font te animeren.
 
 Gebruik de tutorial [Interactivity and Animation with Variable Fonts van Mandy Michael](https://24ways.org/2019/interactivity-and-animation-with-variable-fonts/) om te leren hoe je een variable font kan animeren. 
 
 
 
 ## Modular scale
-Een Modular scale is een getal dat de verhouding weergeeft van de typografische hiërarchie. 
+Een _Modular scale_ is een getal dat de verhouding weergeeft van de typografische hiërarchie. 
 
-<img width="940" height="593" alt="image" src="https://github.com/user-attachments/assets/660e3110-907a-4e00-abd5-81372aa43726" />
+<img width="940" alt="Screenshot van tupescale.com" src="https://github.com/user-attachments/assets/660e3110-907a-4e00-abd5-81372aa43726" />
 
 
 In het artikel [More Meaningful Typography](https://alistapart.com/article/more-meaningful-typography/) staat een uitgebreide uitleg, en hoe je een modular scale kan toepassen op web design. 
