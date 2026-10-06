@@ -15,15 +15,17 @@ Jullie hebben de sprint review achter de rug, dus nu is het tijd om te reflecter
 3. Retrospect
 4. Living standards
 
-## 1. Mappen van bewijslast
+## 1. Mappen van bewijslast (14:00)
 
 We gaan samen de bewijslast in portflow mappen op de indicatoren. 
 
-## 2. Refinement
+**NB:** Zorg dat jouw docenten (Dorien en Justus) tot en met februari toegang hebben tot jouw portflow!
+
+## 2. Refinement (14:15)
 
 Doe de opdrachten die staan in [Refinement](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Refinement).
 
-## 3. Retrospect
+## 3. Retrospect (15:00)
 
 Afgelopen drie weken hebben jullie met een nieuw team samengewerkt aan het project. Hoe kun je deze samenwerking verder verbeteren, dat kun je mooi onderzoeken met een retrospective (ook een onderdeel van Scrum). 
 
@@ -39,7 +41,7 @@ Jullie gaan een retrospective met elkaar houden volgens een vast format. Lees op
 
 Na deze retro ga je de `CONTRIBUTING.md` bijwerken op basis van de nieuwe afspraken. 
 
-## 4. Living standards
+## 4. Living standards (16:00)
 
 Elk team krijgt een link om uit te pluizen en te posten op het random kanaal. Je leest met elkaar het artikel en probeert wat voorbeelden uit, indien dat mogelijk is. 
 
@@ -79,4 +81,4 @@ Zet de antwoorden in je learning journal.
 
 - Beschrijf hoe het format heeft geholpen bij je retrospective?
 - Benoem de inzichten die je hebt en die je voortaan anders wilt aanpakken
-- Wat heb je geleerd van je living standards?
+- Wat heb je geleerd van je living standards oefening?
