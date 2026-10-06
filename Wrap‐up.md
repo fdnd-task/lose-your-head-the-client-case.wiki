@@ -85,18 +85,18 @@ Vraag: Wat neem je mee naar de volgende sprint?
 <!-- Denk ook aan werk uit jaar 1 teams, je kunt pareltjes meenemen in je eigen project.->
 
 
-**🛠️ Voorbereiding presentaties (30 min)**  
+**🛠️ Voorbereiding presentatie (30 min)**  
 
 1. Stel een agenda op, bereid vragen voor die jullie aan de opdrachtgever willen stellen. Waar wil je feedback op? Jullie hebben in de styleguide het kleurenpalet uitgebreid, en met de modular scale variaties gemaakt voor de typografische hiërarchie, vergeet dit niet mee te nemen in de presentatie.
-2. Verdeel de rollen die je inneemt als je presenteert, bijv. wie presenteert, wie notuleert etc. 
-3. Kies een laptop waarop gepresenteerd wordt en zorg ervoor dat alles werkt dat je wilt laten zien
+2. Verdeel de rollen die je inneemt als jullie je het gemaakte werk gaan demonstreren, bijv. wie presenteert, wie notuleert etc. 
+3. Kies een laptop die jullie willen gebruiken en test of alles goed werkt dat je wilt laten zien
 4. Bereid alvast een mail voor met de agenda, een uitleg wat de opdrachtgever te wachten staat tijdens de sprint review (korte email)
 
 <!- 3. Bekijk het werk van eerstejaars en bepaal hoe dit wordt opgenomen-->
 
 **🛠️ Presentaties (15 min per team)**
 
-De presentaties worden bij de grote schermen gehouden, 1 team presenteert, de andere teams luisteren (met verschillende rollen) en een docent luistert mee. Bekijk de [indeling](#indeling)
+De demonstraties worden bij de grote schermen gehouden, 1 team presenteert, de andere teams luisteren (met verschillende rollen) en een docent luistert mee. Bekijk de [indeling](#indeling)
 
 1. Met twee teams en een docent ga je de sprint review oefenen bij een van de grote schermen
 2. Je hebt per groep maximaal 15 minuten, inclusief vragen
