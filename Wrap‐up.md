@@ -88,7 +88,7 @@ Vraag: Wat neem je mee naar de volgende sprint?
 **🛠️ Voorbereiding presentatie (30 min)**  
 
 1. Stel een agenda op, bereid vragen voor die jullie aan de opdrachtgever willen stellen. Waar wil je feedback op? Jullie hebben in de styleguide het kleurenpalet uitgebreid, en met de modular scale variaties gemaakt voor de typografische hiërarchie, vergeet dit niet mee te nemen in de presentatie.
-2. Verdeel de rollen die je inneemt als jullie je het gemaakte werk gaan demonstreren, bijv. wie presenteert, wie notuleert etc. 
+2. Verdeel de rollen die je inneemt als jullie gaan presenteren, bijv. wie presenteert, wie notuleert etc. 
 3. Kies een laptop die jullie willen gebruiken en test of alles goed werkt dat je wilt laten zien
 4. Bereid alvast een mail voor met de agenda, een uitleg wat de opdrachtgever te wachten staat tijdens de sprint review (korte email)
 
