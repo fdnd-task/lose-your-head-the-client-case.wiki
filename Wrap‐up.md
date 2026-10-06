@@ -135,15 +135,16 @@ Groep 3
 Voor vrijdag hebben jullie portflow bewijslast klaar om te mappen op indicatoren, inclusief STARR's(!!)
 
 Portflow bewijslast:
-1. S14: Projectinrichting
+1. S14: Scrum team
 2. S14: Datamodel
 3. S14: Code & Design Review W1
 4. S14: Styleguide
-5. S14: Standup
-6. S14: Code & Design Review W2
-7. S14: SvelteKit Principes
-8. S14: Sprint review (na sprint review)
-9. S14: ...
+5. S14: Design Critique
+6. S14: Progressive Enhancement onderzoek
+7. S14: Server-side first component
+8. S14: Modular scale
+9. S14: Sprint review (na sprint review)
+10. S14: ...
 
 We doen dan ook een "kampvuursessie" met een docent erbij. 
 
