@@ -82,7 +82,7 @@ Gaan we samen maken
 Het doel van de sprint review is het verzamelen van feedback, het bespreken van voortgang en het vooruitkijken naar de volgende sprint. Met de feedback die je verzamelt tijdens de sprint review kun je de prioriteit op je projectboard bijwerken. 
 
 Vraag: Wat neem je mee naar de volgende sprint? 
-<!-- Denk ook aan werk uit jaar 1 teams, je kunt pareltjes meenemen in je eigen project.->
+<!-- Denk ook aan werk uit jaar 1 teams, je kunt pareltjes meenemen in je eigen project.-->
 
 
 **🛠️ Voorbereiding presentatie (30 min)**  
