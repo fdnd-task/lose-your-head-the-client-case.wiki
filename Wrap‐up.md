@@ -23,12 +23,9 @@ We gaan samen aan de slag met het updaten van de oplever [todo lijst](https://gi
 
 Wat moet er in de oplevering zitten?
 
-Gaan we samen maken
-# Opleverlijst
+Hebben we samen uitgebreid:
 
-- LEARNINGS.md
-
-## Readme
+##### Readme
 - Inhoudsopgave
 - Live link
 - Installatie instructies
@@ -42,7 +39,7 @@ Gaan we samen maken
 - Link naar code conventies
 - Link naar CONTRIBUTING.MD
 
-## Website
+##### Website
 - Dod's van de leertaak
 - RAPPE principes gechecked
 - Geen onnodige code gecomment
@@ -55,7 +52,7 @@ Gaan we samen maken
 - Halfafgemaakte taken, in issue beschrijven wat er nog afgemaakt aan moet worden en terug op de backlog. Branch mag blijven bestaan. 
 - Zorgen dat het online staat(livelink)
 
-## Projectboard
+##### Projectboard
 - Nette label gebruik
 - Issues zijn geprioriteert in de backlog
 - Backlog, Epics, user stories, taken
@@ -65,7 +62,7 @@ Gaan we samen maken
 - Issues in de juiste kolommen
 - Issues zijn assigned
 
-## Voorbereiden van de review
+##### Voorbereiden van de review
 - Live link
 - Voorbereiden wat we willen laten zien
 - Afspraak maken
