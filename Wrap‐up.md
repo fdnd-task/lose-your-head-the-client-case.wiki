@@ -107,7 +107,7 @@ De demonstraties worden bij de grote schermen gehouden, 1 team presenteert, de a
 #### Indeling:
 
 Groep 1
-* **Docent**: Joost
+* **Docent**: Joost, aan de ene kant
 * Africanair
 * Buurtcampuskrant
 * Footguard
@@ -115,7 +115,7 @@ Groep 1
 
 Groep 2
 
-* **Docent**: Krijn
+* **Docent**: Krijn, aan de andere kant
 * HvanA.nl Barometer
 * Nebula Xplorer 
 * Preludefonds Instrumentenuitleen
@@ -123,7 +123,7 @@ Groep 2
 
 
 Groep 3
-* **Docent**: Dorien
+* **Docent**: Dorien, Aquarium
 * Q42 Museumplatform
 * Quickscan dashboard
 * SnappThis
