@@ -52,19 +52,21 @@ Elk team krijgt een link om uit te pluizen en te posten op het random kanaal. Je
 
 |Team|Link|
 |------|-----|
-|Oncollaboration|https://css-tricks.com/what-can-we-actually-do-with-corner-shape/|
+|Toolgankelijk|https://css-tricks.com/what-can-we-actually-do-with-corner-shape/|
 |Herstelkompas|https://una.im/follow-the-anchor/|
-|Civic social media|https://simonwillison.net/2025/Oct/7/vibe-engineering/|
-|Adconnect|https://webkit.org/blog/17339/subgrid-how-to-line-up-elements-to-your-hearts-content/|
+|Africanair|https://simonwillison.net/2025/Oct/7/vibe-engineering/|
+|Herstelkompas|https://webkit.org/blog/17339/subgrid-how-to-line-up-elements-to-your-hearts-content/|
 |Footguard|https://frontendmasters.com/blog/breakpoint-columns-five-ways-which-do-you-like/|
-|Bijlmerchronicles|https://www.a11y-collective.com/blog/focus-indicator/|
-|Bajeslab|https://frontendmasters.com/blog/learn-media-queries/|
-|Milledoni|https://2ality.com/2025/09/css-inner-breakpoints.html|
-|Design for recognition|https://lea.verou.me/blog/2025/user-effort/|
+|HvanA.nl Barometer|https://www.a11y-collective.com/blog/focus-indicator/|
+|Preludefonds Instrumentenuitleen |https://frontendmasters.com/blog/learn-media-queries/|
+|Prologg|https://2ality.com/2025/09/css-inner-breakpoints.html|
+|Prologg|https://lea.verou.me/blog/2025/user-effort/|
 |Sron|https://www.theguardian.com/technology/2025/sep/28/why-i-gave-the-world-wide-web-away-for-free|
-|Embassy of the free mind|https://utilitybend.com/blog/styling-siblings-with-CSS-has-never-been-easier.-Experimenting-with-sibling-count-and-sibling-index/|
+|Q42 Museumplatform|https://utilitybend.com/blog/styling-siblings-with-CSS-has-never-been-easier.-Experimenting-with-sibling-count-and-sibling-index/|
 |Buurtcampuskrant|https://www.oddbird.net/2025/09/23/type-units/|
 |SnappThis|https://frontendmasters.com/blog/the-coyier-css-starter/|
+|Quickscan dashboard|http://polypane.app/blog/the-root-scroller-and-how-not-to-lose-it|
+
 
 _💡 ProTip: Lees al deze artikelen en maak samenvattingen op je Gist, learning journal of i love web._
 
