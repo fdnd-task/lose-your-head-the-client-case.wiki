@@ -14,7 +14,7 @@ Vandaag leer je om de informatie in kaart te brengen en te structureren. Dat doe
 3. Wireframes
 4. Data model
 
-### 1. Wat is informatie architectuur?
+## 1. Wat is informatie architectuur?
 
 Informatie Architectuur gaat over:  
 - Welke informatie je laat zien
@@ -28,7 +28,7 @@ Zoek met je team online naar een definitie van Informatie Architectuur. Schrijf 
 1. Zoek online naar wat informatie architectuur is, schrijf de definitie op het bord
 2. Zoek online naar voorbeelden van hoe je informatie architectuur kunt weergeven, schrijf deze op het bord.
 
-### 2. Sitemap
+## 2. Sitemap
 
 Schets een sitemap van de verschillende pagina's van de opdracht die je deze week hebt gekregen (overzicht-, detail-, formulierpagina, etc ...).
 
@@ -43,7 +43,7 @@ Doe deze oefening op het whiteboard.
 2. Onderzoek welke pagina's de website moet krijgen, of al heeft. Gebruik de briefing die je hebt gehad, de documentatie en/of het design dat je hebt gekregen.
 3. Teken de homepage bovenaan en geef deze pagina nummer 0. Teken daarnaast alle andere pagina's/routes, geef ze een titel en een nummer. Teken daarna de pagina's die een niveau dieper horen en geef ze de nummers 1.1, 1.2, ... of 2.1, 2.2, ... als ze onder pagina 2.0 vallen. Teken een niveau dieper als er nog meer pagina's zijn, pas de nummering aan, trek lijnen, etc ...
 
-### 3. User journey
+## 3. User journey
 
 Wie is jouw eindgebruiker? Wie gaat het project gebruiken? Bedenk wat een doel kan zijn voor de eindgebruiker op jouw website en teken de flow die de eindgebruiker doorloopt om dat te bereiken. Dit kan in een flowchart of schetsend. Kijk eens naar voorbeelden online. 
 
@@ -61,7 +61,7 @@ Doe deze oefening op het whiteboard.
 1. Maak één user journey voor jouw eindgebruiker
 2. Geef op een duidelijke manier aan wat de stappen zijn
 
-### 4. Wireframes
+## 4. Wireframes
 
 Teken nette wireframes van de verschillende pagina van de website die je gaat ontwerpen en maken, en bepaal welke data dynamisch moet worden. 
 
@@ -99,7 +99,7 @@ Doe deze oefening op het whiteboard.
 *Tabel in Directus met kolom namen.*
 
 
-#### Extra bronnen
+### Extra bronnen
 
 - [Directus Data Model](https://docs.directus.io/app/data-model.html)
 - [Information architecture: A beginner’s guide](https://www.wix.com/blog/information-architecture)
@@ -108,14 +108,14 @@ Doe deze oefening op het whiteboard.
 - [Student onderzoek naar information architecture](https://blogs.city.ac.uk/sayici-inm452-2016/2017/01/07/inm401-information-architecture-coursework/)
 
 
-### 💪 Extra uitdagingen
+## 💪 Extra uitdagingen
 
 - Maak een conventie voor je datamodel (bijv. dat je het up-to-date houdt als inzichten veranderen) en beschrijf dat in `CONTRIBUTING.md`
 - Vergelijk jullie datamodel met het model van andere teams: wat valt je op?
 - Maak de sitemap, user journey en datamodel in [mermaid.live](https://mermaid.live/edit) of [PlantUML](https://www.plantuml.com/plantuml) en voeg die toe aan je `README.md`
 
 
-### ✒️ Leervragen
+## ✒️ Leervragen
 
 Zet de antwoorden in je learning journal:
 1. Wat is informatie architectuur in je eigen woorden?
