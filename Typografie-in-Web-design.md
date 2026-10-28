@@ -1,7 +1,3 @@
-# Lose Your Head - The Client Case
-
-## Typografie in Web design
-
 Waarin je (meer) leert over lettertypes, hierarchie, schaal, font-pairing en toegankelijkheid
 
 
