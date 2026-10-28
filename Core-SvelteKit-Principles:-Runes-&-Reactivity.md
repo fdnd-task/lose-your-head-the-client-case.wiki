@@ -1,5 +1,3 @@
-## Lose Your Head - The Client Case
-
 Over hoe in SvelteKit websites server-side first worden opgebouwd, en hoe je die vervolgens enhanced met reactivity via runes.
 
 Progressive enhancement helpt de eindgebruiker: die krijgt een website die altijd werkt, ook op een trage verbinding, een oud device, als JavaScript faalt of niet wordt ondersteund.
@@ -13,7 +11,7 @@ Jullie onderzoeken hoe bestaande FDND projecten werken met én zonder client-sid
 1. Onderzoek met AI server-side first en Progressive Enhancement in SvelteKit
 2. Server-side first bouwen en vervolgens enhancen met reactivity en runes
 
-### 1. Onderzoek met AI server-side first & Progressive Ehancement in SvelteKit
+## 1. Onderzoek met AI server-side first & Progressive Ehancement in SvelteKit
 
 SvelteKit is zo ontworpen dat pagina's en formulieren ook zonder client-side JavaScript kunnen werken: navigatie via echte <a> links, formulieren via `POST-requests` of `GET-requests`. JavaScript voegt daarna snelheid en interactiviteit toe (client-side routing, optimistic UI, reactivity), maar is niet verplicht om de core functionality te laten werken.
 
@@ -45,7 +43,7 @@ Bekijk in teams de volgende drie FDND projecten:
 3. Zoek, voor de features die het níet doen, met hulp van de [AI Chat van de HvA](https://aichat.hva.nl/) per feature uit **waarom** (door welke code) het niet werkt, en **hoe** dit opgelost zou kunnen worden volgens het principe van progressive enhancement.
 4. Schrijf op het whiteboard per feature de **wat**, **waarom** en **hoe** én de bijbehorende prompts op.
 
-### 2. Server-side first bouwen en vervolgens enhancen met reactivity en runes
+## 2. Server-side first bouwen en vervolgens enhancen met reactivity en runes
 
 Voordat je een component enhanced, ofwel reactief maakt, zorg je ervoor dat het eerst server-side goed werkt. In SvelteKit forceer je dit door client-side rendering (en dus hydration) voor een route uit te zetten:
 
@@ -73,7 +71,7 @@ Zolang deze regel erin staat, moet de pagina volledig werken op basis van server
    - Gebruik `$effect` alleen waar het echt nodig is (bijv. een externe library initialiseren) — niet als vervanging voor `load()` of form actions.
 6. Noteer in je learning journal: wat deed je component vóór de enhancement (server-only), en wat voegt de JS-laag concreet toe?
 
-#### Extra bronnen
+### Extra bronnen
 
 - [Deeltaak Progressive Enhancement](https://github.com/fdnd-task/progressive-enhancement/blob/main/docs/INSTRUCTIONS.md)
 - [web.dev: Learn Progressive Enhancement](https://web.dev/learn/design/progressive-enhancement/)
@@ -86,7 +84,7 @@ Zolang deze regel erin staat, moet de pagina volledig werken op basis van server
 - [How to Use LLMs as a Coding Assistant (The Prompt Engineer's Way)](https://freedium.cfd/https://medium.com/design-bootcamp/how-to-use-llms-as-a-coding-assistant-the-prompt-engineers-way-f3fa8ea3aa2c)
 - Leer meer over het maken van goede prompts via [Prompt Engineering Guide](https://www.promptingguide.ai/)
 
-### ✒️ Leervragen
+## ✒️ Leervragen
 
 Zet de antwoorden in je learning journal:
 1. Wat is progressive enhancement in je eigen woorden, en waarom past dit bij SvelteKit?
