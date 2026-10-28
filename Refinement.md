@@ -1,7 +1,3 @@
-# Lose Your Head - The Client Case
-
-## Refinement
-
 Over refinement en verloop van een sprint.
 
 ### Aanpak
@@ -9,7 +5,7 @@ Over refinement en verloop van een sprint.
 
 Deze sprint hebben we de [standup, scrum rollen en sprintplanning](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Projectinrichting) behandeld. Om een goede volgende sprintplanning uit te kunnen voeren is het belangrijk dat de stories op de backlog klaar zijn om opgepakt te worden. Dit wordt gedaan in een "refinement".
 
-### Refinement
+## Refinement
 
 Om ervoor te zorgen dat stories _echt_ klaar zijn om gepland te kunnen worden in de sprintplanning doen we een refinement. In deze meeting zorg je met elkaar ervoor dat de stories die op de backlog staan duidelijk zijn omschreven, gepokerd zijn en voldoen aan de Definition of Ready (die je samen hebt afgesproken).
 
@@ -47,7 +43,7 @@ _Welke onderdelen van Scrum waar in de de sprint_
 - [Scrum @ Agile Scrum Group](https://agilescrumgroup.nl)
 
 
-### ✒️ Leervragen
+## ✒️ Leervragen
 
 Zet de antwoorden in je learning journal:
 1. Hoe ging de refinement op de backlog?
