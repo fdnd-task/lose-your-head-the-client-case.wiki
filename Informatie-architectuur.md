@@ -1,7 +1,3 @@
-# Lose Your Head - The Client Case
-
-## Informatie Architectuur
-
 Over hoe het structureren en organiseren van informatie op de frontend invloed heeft op de Content modelling van je (headless) CMS, informatie architectuur (IA).
 
 IA helpt de eindgebruiker: die krijgt een website die logisch voelt.
