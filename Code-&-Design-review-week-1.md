@@ -1,9 +1,6 @@
-# Lose Your Head - The Client Case
-
-## Code/Design review - Content modelling
 Je bent deze week met je team begonnen voor een nieuwe opdrachtgever. Jullie hebben een debriefing geschreven, teamsafspraken gemaakt en een eerste versie klaar staan voor het project. Na deze week zijn jullie klaar om van start te gaan. Vandaag reviewen jullie de projectinrichting van twee andere teams.
 
-### Werkwijze
+### Aanpak
 Deze week staat in het teken van: **“Stel je komt als nieuw teamlid bij dit project, kun je dan voldoende inlezen en aan de slag?”**  Je gaat in jouw huidige team twee andere teams reviewen. Noteer op het whiteboard welke teams/opdrachtgevers jullie gaan reviewen, zodat elk team feedback krijgt.  
 
 Je werkt binnen jouw huidige team:
@@ -12,7 +9,7 @@ Je werkt binnen jouw huidige team:
 3. Loop de projectomgeving door aan de hand van onderstaande criteria.  
 4. Schiet issues in bij het team dat je reviewt. Zorg dat deze duidelijk zijn en constructieve feedback bevatten.  
 
-### Project review criteria
+## Project review criteria
 
 1. **Stories & taken in Projectboard**  
    - Zijn de resultaten uit de debrief zichtbaar vertaald naar stories en taken?  
@@ -43,7 +40,7 @@ Je werkt binnen jouw huidige team:
    - Heeft de codebase een logische mappenstructuur?  
    - Kun je zonder hulp lokaal starten?  
 
-### Openstaande vragen bepalen
+## Openstaande vragen bepalen
 Code/design review afgerond? Formuleer waar jullie op dit moment nog hulp bij kunnen gebruiken. 
 1. Bepaal samen met je team drie vragen waar jullie nu nog géén antwoord op hebben. Noteer deze vragen op het whiteboard.
    - Elk teamlid bedenkt één vraag.  
