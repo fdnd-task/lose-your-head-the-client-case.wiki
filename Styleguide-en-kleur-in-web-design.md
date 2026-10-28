@@ -5,7 +5,7 @@ Voor het maken van een styleguide breng je eerst de verschillende onderdelen van
 
 In deze workshop ga je met je team een kleurenpalet samenstellen om te gebruiken voor de styleguide van jouw opdracht. Daarna ga je bedenken hoe je dit slim in code kan opzetten met behulp van een aantal (moderne) tips over kleur in CSS.
 
-## Kleurenpalet samenstellen
+## Kleurenpalet
 Een kleurenpalet bestaat uit verschillende kleuren die gebruikt kunnen worden in een ontwerp. Als je de kleuren voor een ontwerp goed vastlegt in de styleguide kan je met je team goede afspraken maken en zorg je ervoor dat het ontwerp consistent kan worden toegepast.
 
 In styleguides zie je soms dat een kleurenpalet bestaat uit een paar kleuren. Maar een goed webdesign kan je niet met 5 kleuren maken. Er zijn veel meer kleuren nodig voor een goed ontwerp. 
@@ -21,10 +21,10 @@ Een tip voor een goed bruikbaar kleurenpalet is: bepaal meerdere donkere en lich
 
 Een kleurenpalet bestaat meestal uit een primaire kleur, secundaire kleur (of contrast kleur), accent kleuren en een neutrale kleur voor achtergronden, lijnen, teksten of iconen. Per kleur heb je 5–10 lichtere en donkere varianten nodig waar je uit kan kiezen.
 
-#### 🛠️ Opdracht: Kleuren bepalen
+#### 🛠️ Opdracht: Kleuren bepalen voor jullie opdracht
 Maak een overzicht van alle kleuren die jullie in het ontwerp hebben gebruikt. Bepaal de `Hue` van deze kleur.
 
-#### 🛠️ Opdracht: Kleurvariaties bepalen 
+#### 🛠️ Opdracht: Kleurvariaties bepalen voor jullie opdracht
 Breid je kleurenpalet uit met verschillende donkere en lichte varianten in `HSL`. Ieder teamlid maakt 3 donkere varianten per kleur, en 3 lichte varianten per kleur. Zo krijg je een kleurenpalet met 7 variaties per kleur.
 
 💡 Je kan donkere en lichte variatie maken door de _lightness_ in `HSL()` te veranderen, maar het kan mooier zijn om de _hue_ aan te passen, zodat je een warme, rijke kleurvariatie krijgt.
@@ -36,7 +36,7 @@ Bespreek de verschillende versies en stel 1 kleurenpalet samen. (Bewaar je varia
 
 Bepaal de primaire kleur, secundaire kleur, accent kleuren en neutrale kleur in `HSL()` waarden in Figma en denk na over de naamgeving voor `custom properties`. Zou je `custom properties` kunnen gebruiken voor de `--h`, `--s` en de `--l`?
 
-#### 🛠️ Opdracht: light/darkmode
+#### 🛠️ Opdracht: light/darkmode voor jullie opdracht
 Ontwerp allemaal een dark-mode versie (of light-mode als je al een donkere versie hebt). Alle teamleden maken in Figma dezelfde pagina met dark-mode kleuren. Zorg dat je minimaal 3 verschillende versies hebt, bespreek de verschillende versies en stel 1 ontwerp samen op basis van jullie beste ideeën en uitwerkingen. (Bewaar je variaties)
 
 💡 Let op dat wit op zwart een te hoog contrast kan hebben. Vooral als een gebruiker het scherm heel fel heeft staan. Probeer eens donker grijs op de achtergrond. En hoe ziet dit eruit met hele licht grijze teksten?
