@@ -1,7 +1,3 @@
-# Lose Your Head - The Client Case
-
-## Sprint Planning
-
 Instructies lezen, project plannen en de briefing voorbereiden.
 
 ### Opdrachten tijdens de workshop
