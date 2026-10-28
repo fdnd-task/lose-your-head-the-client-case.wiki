@@ -1,7 +1,3 @@
-# Lose Your Head - The Client Case
-
-## Wrap-up
-<!-- Leuke intro -->
 Hoe ver ben je gekomen? Laatste dingen afmaken, elkaar helpen, documentatie op orde brengen, sprint review voorbereiden.
 
 ### Aanpak
@@ -13,19 +9,19 @@ Vorige sprint hebben we samen een [todo lijst](https://github.com/fdnd-task/your
 2. Voorbereiding sprint review
 4. Voorbereiding retrospect
 
-### 1. Oplevering
+## 1. Oplevering
 
 We gaan samen aan de slag met het updaten van de oplever [todo lijst](https://github.com/fdnd-task/your-tribe-for-life-squad-page/wiki/Wrap%E2%80%90up), deze kun je dan verwerken in de `CONTRIBUTING.md`. Deze keer meer gefocused op de sprint oplevering.
 
 **🛠️ Opdracht 1 (15 min)**  
 
-#### Sprint oplever todo's:
+### Sprint oplever todo's:
 
 Wat moet er in de oplevering zitten?
 
 Hebben we samen uitgebreid:
 
-##### Readme
+### Readme
 - Inhoudsopgave
 - Live link
 - Installatie instructies
@@ -39,7 +35,7 @@ Hebben we samen uitgebreid:
 - Link naar code conventies
 - Link naar CONTRIBUTING.MD
 
-##### Website
+### Website
 - Dod's van de leertaak
 - RAPPE principes gechecked
 - Geen onnodige code gecomment
@@ -52,7 +48,7 @@ Hebben we samen uitgebreid:
 - Halfafgemaakte taken, in issue beschrijven wat er nog afgemaakt aan moet worden en terug op de backlog. Branch mag blijven bestaan. 
 - Zorgen dat het online staat(livelink)
 
-##### Projectboard
+### Projectboard
 - Nette label gebruik
 - Issues zijn geprioriteert in de backlog
 - Backlog, Epics, user stories, taken
@@ -62,7 +58,7 @@ Hebben we samen uitgebreid:
 - Issues in de juiste kolommen
 - Issues zijn assigned
 
-##### Voorbereiden van de review
+### Voorbereiden van de review
 - Live link
 - Voorbereiden wat we willen laten zien
 - Afspraak maken
@@ -73,7 +69,7 @@ Hebben we samen uitgebreid:
    - Notulist
    - Presentatoren
 
-### 2. Voorbereiding sprint review
+## 2. Voorbereiding sprint review
 
 Het doel van de sprint review is het verzamelen van feedback, het bespreken van voortgang en het vooruitkijken naar de volgende sprint. Met de feedback die je verzamelt tijdens de sprint review kun je de prioriteit op je projectboard bijwerken. 
 
@@ -100,7 +96,7 @@ De demonstraties worden bij de grote schermen gehouden, 1 team presenteert, de a
 4. Daarna geeft een andere team de presentatie, en herhaal je deze stappen.
 
 
-#### Indeling:
+### Indeling:
 
 Groep 1
 * **Docent**: Joost, aan de ene kant
@@ -127,7 +123,7 @@ Groep 3
 
 
 
-### 3. Voorbereiding retrospect
+## 3. Voorbereiding retrospect
 
 Voor vrijdag hebben jullie portflow bewijslast klaar om te mappen op indicatoren, inclusief STARR's(!!)
 
@@ -145,19 +141,19 @@ Portflow bewijslast:
 
 We doen dan ook een "kampvuursessie" met een docent erbij. 
 
-#### Extra bronnen
+### Extra bronnen
 <!-- Extra links voor documentatie en tutorials -->
 - [What is a sprint review @ Scrum](https://www.scrum.org/resources/what-is-a-sprint-review)
 - [Sprint review @ Atlassian](https://www.atlassian.com/agile/scrum/sprint-reviews)
 
 
 <!--
-### 💪 Extra uitdagingen
+## 💪 Extra uitdagingen
  Dit is optioneel voor de hardlopers die iets extra's willen. 
 -->
 
 
-### ✒️ Leervragen
+## ✒️ Leervragen
 <!-- Een drietal vragen die ze kunnen opnemen in hun learning journal, waar de squadleaders dan weer op terug komen op vrijdag. -->
 
 Zet de antwoorden in je learning journal.
