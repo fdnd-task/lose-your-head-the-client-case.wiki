@@ -44,7 +44,7 @@ Een _Modular scale_ is een getal dat de verhouding weergeeft van de typografisch
 
 In het artikel [More Meaningful Typography](https://alistapart.com/article/more-meaningful-typography/) staat een uitgebreide uitleg, en hoe je een modular scale kan toepassen op web design. 
 
-### Opdracht: Varieren met hiërarchie en de Modular Scale voor jullie opdracht
+### 🛠️ Opdracht: Varieren met hiërarchie en de Modular Scale voor jullie opdracht
 
 
 1. Maak met je team 3 variaties waarbij je verschillende modular scales toepast op jullie opdracht. Gebruik hiervoor de website [Typescale.com](https://typescale.com).
