@@ -1,11 +1,7 @@
-# Lose Your Head - The Client Case
-
-## Retrospect
 <!-- Leuke intro -->
-
 Terugkijken op de afgelopen 3 weken, wat heb je allemaal geleerd en wat kun je de volgende keer beter doen.
 
-## Aanpak
+### Aanpak
 <!-- We schrijven in principe geen tutorials maar helpen ze op weg. -->
 
 Jullie hebben de sprint review achter de rug, dus nu is het tijd om te reflecteren op de samenwerking de afgelopen drie weken. Vandaag gaan jullie aan de slag met de volgende onderdelen:
@@ -76,7 +72,7 @@ _💡 ProTip: Lees al deze artikelen en maak samenvattingen op je Gist, learning
 - Check die lijst van de living standards 🤯
 
 
-### ✒️ Leervragen
+## ✒️ Leervragen
 <!-- Een drietal vragen die ze kunnen opnemen in hun learning journal, waar de squadleaders dan weer op terug komen op vrijdag. -->
 
 Zet de antwoorden in je learning journal.
