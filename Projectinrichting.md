@@ -1,7 +1,3 @@
-# Lose Your Head - The Client Case
-
-## Project inrichting
-
 Over SCRUM: Team, Sprint planning en Stand-up
 
 ### Aanpak
