@@ -1,7 +1,3 @@
-# Lose Your Head - The Client Case
-
-## Styleguide en kleur
-
 Een styleguide is essentieel voor het begrijpen en toepassen van een huisstijl. Een styleguide geeft voorbeelden en uitleg over hoe iets eruit moet zien. Een styleguide helpt bij het ontwerpen en bouwen van een website, zodat de verschillende elementen consistent worden toegepast.
 
 ### Aanpak
